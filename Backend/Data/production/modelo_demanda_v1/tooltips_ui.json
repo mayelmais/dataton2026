@@ -1,0 +1,1169 @@
+{
+  "version": "1.0.0",
+  "textos_estandar": {
+    "necesidad_latente": "Estimación de personas con necesidad potencial del servicio. No representa demanda efectiva ni uso observado.",
+    "tendencia": "Describe el cambio de la necesidad estimada frente a 2026 según las reglas aprobadas en I.1.",
+    "intensidad": "Clasificación territorial aprobada para lectura comparativa. No es un score nuevo ni una prioridad automática.",
+    "low_high": "Los valores LOW y HIGH son sensibilidad del proyecto. No son intervalos oficiales publicados por INEGI.",
+    "presion_caas": "La presión residencial compara necesidad potencial con CAAS 2020 como benchmark histórico. No representa capacidad observada en 2026.",
+    "denominador_pequeno": "El denominador CAAS es pequeño; la razón de presión debe interpretarse con cautela.",
+    "caas_sin_registro": "No hay registro CAAS comparable para esta alcaldía. La presión residencial no está disponible.",
+    "ageb_indeterminada": "Información de población 60+ suprimida en el Censo 2020. No se asignó una estimación territorial específica a esta AGEB.",
+    "ingreso_laboral": "INGTRHOG laboral es un proxy de ingreso laboral reportado; no equivale al ingreso total del hogar ni a capacidad de pago observada.",
+    "calidad_evidencia": "La calidad de evidencia resume las limitaciones de las fuentes y supuestos disponibles. No es una calificación oficial."
+  },
+  "interpretaciones_alcaldia_i1_aprobadas": [
+    {
+      "cve_alcaldia": "09002",
+      "servicio": "DIA_COMUNITARIO",
+      "anio": 2026,
+      "texto_interpretacion_corta": "Para 2026 se estiman 1,840 personas; tendencia ESTABLE. Modalidad diurna armonizada."
+    },
+    {
+      "cve_alcaldia": "09002",
+      "servicio": "DIA_COMUNITARIO",
+      "anio": 2027,
+      "texto_interpretacion_corta": "Para 2027 se estiman 1,919 personas; tendencia AUMENTO. Modalidad diurna armonizada."
+    },
+    {
+      "cve_alcaldia": "09002",
+      "servicio": "DIA_COMUNITARIO",
+      "anio": 2029,
+      "texto_interpretacion_corta": "Para 2029 se estiman 2,083 personas; tendencia AUMENTO. Modalidad diurna armonizada."
+    },
+    {
+      "cve_alcaldia": "09002",
+      "servicio": "DIA_COMUNITARIO",
+      "anio": 2031,
+      "texto_interpretacion_corta": "Para 2031 se estiman 2,253 personas; tendencia AUMENTO. Modalidad diurna armonizada."
+    },
+    {
+      "cve_alcaldia": "09002",
+      "servicio": "PERSONAL_ENFERMERIA",
+      "anio": 2026,
+      "texto_interpretacion_corta": "Para 2026 se estiman 5,171 personas; tendencia ESTABLE. No equivale a trabajadores."
+    },
+    {
+      "cve_alcaldia": "09002",
+      "servicio": "PERSONAL_ENFERMERIA",
+      "anio": 2027,
+      "texto_interpretacion_corta": "Para 2027 se estiman 5,392 personas; tendencia AUMENTO. No equivale a trabajadores."
+    },
+    {
+      "cve_alcaldia": "09002",
+      "servicio": "PERSONAL_ENFERMERIA",
+      "anio": 2029,
+      "texto_interpretacion_corta": "Para 2029 se estiman 5,848 personas; tendencia AUMENTO. No equivale a trabajadores."
+    },
+    {
+      "cve_alcaldia": "09002",
+      "servicio": "PERSONAL_ENFERMERIA",
+      "anio": 2031,
+      "texto_interpretacion_corta": "Para 2031 se estiman 6,320 personas; tendencia AUMENTO. No equivale a trabajadores."
+    },
+    {
+      "cve_alcaldia": "09002",
+      "servicio": "RESIDENCIAL",
+      "anio": 2026,
+      "texto_interpretacion_corta": "Para 2026 se estiman 826 personas; tendencia ESTABLE. Presión contra CAAS observada en 2020."
+    },
+    {
+      "cve_alcaldia": "09002",
+      "servicio": "RESIDENCIAL",
+      "anio": 2027,
+      "texto_interpretacion_corta": "Para 2027 se estiman 862 personas; tendencia AUMENTO. Presión contra CAAS observada en 2020."
+    },
+    {
+      "cve_alcaldia": "09002",
+      "servicio": "RESIDENCIAL",
+      "anio": 2029,
+      "texto_interpretacion_corta": "Para 2029 se estiman 936 personas; tendencia AUMENTO. Presión contra CAAS observada en 2020."
+    },
+    {
+      "cve_alcaldia": "09002",
+      "servicio": "RESIDENCIAL",
+      "anio": 2031,
+      "texto_interpretacion_corta": "Para 2031 se estiman 1,012 personas; tendencia AUMENTO. Presión contra CAAS observada en 2020."
+    },
+    {
+      "cve_alcaldia": "09003",
+      "servicio": "DIA_COMUNITARIO",
+      "anio": 2026,
+      "texto_interpretacion_corta": "Para 2026 se estiman 2,338 personas; tendencia ESTABLE. Modalidad diurna armonizada."
+    },
+    {
+      "cve_alcaldia": "09003",
+      "servicio": "DIA_COMUNITARIO",
+      "anio": 2027,
+      "texto_interpretacion_corta": "Para 2027 se estiman 2,428 personas; tendencia AUMENTO. Modalidad diurna armonizada."
+    },
+    {
+      "cve_alcaldia": "09003",
+      "servicio": "DIA_COMUNITARIO",
+      "anio": 2029,
+      "texto_interpretacion_corta": "Para 2029 se estiman 2,613 personas; tendencia AUMENTO. Modalidad diurna armonizada."
+    },
+    {
+      "cve_alcaldia": "09003",
+      "servicio": "DIA_COMUNITARIO",
+      "anio": 2031,
+      "texto_interpretacion_corta": "Para 2031 se estiman 2,801 personas; tendencia AUMENTO. Modalidad diurna armonizada."
+    },
+    {
+      "cve_alcaldia": "09003",
+      "servicio": "PERSONAL_ENFERMERIA",
+      "anio": 2026,
+      "texto_interpretacion_corta": "Para 2026 se estiman 6,673 personas; tendencia ESTABLE. No equivale a trabajadores."
+    },
+    {
+      "cve_alcaldia": "09003",
+      "servicio": "PERSONAL_ENFERMERIA",
+      "anio": 2027,
+      "texto_interpretacion_corta": "Para 2027 se estiman 6,929 personas; tendencia AUMENTO. No equivale a trabajadores."
+    },
+    {
+      "cve_alcaldia": "09003",
+      "servicio": "PERSONAL_ENFERMERIA",
+      "anio": 2029,
+      "texto_interpretacion_corta": "Para 2029 se estiman 7,448 personas; tendencia AUMENTO. No equivale a trabajadores."
+    },
+    {
+      "cve_alcaldia": "09003",
+      "servicio": "PERSONAL_ENFERMERIA",
+      "anio": 2031,
+      "texto_interpretacion_corta": "Para 2031 se estiman 7,978 personas; tendencia AUMENTO. No equivale a trabajadores."
+    },
+    {
+      "cve_alcaldia": "09003",
+      "servicio": "RESIDENCIAL",
+      "anio": 2026,
+      "texto_interpretacion_corta": "Para 2026 se estiman 1,034 personas; tendencia ESTABLE. Presión contra CAAS observada en 2020."
+    },
+    {
+      "cve_alcaldia": "09003",
+      "servicio": "RESIDENCIAL",
+      "anio": 2027,
+      "texto_interpretacion_corta": "Para 2027 se estiman 1,075 personas; tendencia AUMENTO. Presión contra CAAS observada en 2020."
+    },
+    {
+      "cve_alcaldia": "09003",
+      "servicio": "RESIDENCIAL",
+      "anio": 2029,
+      "texto_interpretacion_corta": "Para 2029 se estiman 1,157 personas; tendencia AUMENTO. Presión contra CAAS observada en 2020."
+    },
+    {
+      "cve_alcaldia": "09003",
+      "servicio": "RESIDENCIAL",
+      "anio": 2031,
+      "texto_interpretacion_corta": "Para 2031 se estiman 1,242 personas; tendencia AUMENTO. Presión contra CAAS observada en 2020."
+    },
+    {
+      "cve_alcaldia": "09004",
+      "servicio": "DIA_COMUNITARIO",
+      "anio": 2026,
+      "texto_interpretacion_corta": "Para 2026 se estiman 516 personas; tendencia ESTABLE. Modalidad diurna armonizada."
+    },
+    {
+      "cve_alcaldia": "09004",
+      "servicio": "DIA_COMUNITARIO",
+      "anio": 2027,
+      "texto_interpretacion_corta": "Para 2027 se estiman 539 personas; tendencia AUMENTO. Modalidad diurna armonizada."
+    },
+    {
+      "cve_alcaldia": "09004",
+      "servicio": "DIA_COMUNITARIO",
+      "anio": 2029,
+      "texto_interpretacion_corta": "Para 2029 se estiman 584 personas; tendencia AUMENTO. Modalidad diurna armonizada."
+    },
+    {
+      "cve_alcaldia": "09004",
+      "servicio": "DIA_COMUNITARIO",
+      "anio": 2031,
+      "texto_interpretacion_corta": "Para 2031 se estiman 630 personas; tendencia AUMENTO. Modalidad diurna armonizada."
+    },
+    {
+      "cve_alcaldia": "09004",
+      "servicio": "PERSONAL_ENFERMERIA",
+      "anio": 2026,
+      "texto_interpretacion_corta": "Para 2026 se estiman 1,465 personas; tendencia ESTABLE. No equivale a trabajadores."
+    },
+    {
+      "cve_alcaldia": "09004",
+      "servicio": "PERSONAL_ENFERMERIA",
+      "anio": 2027,
+      "texto_interpretacion_corta": "Para 2027 se estiman 1,527 personas; tendencia AUMENTO. No equivale a trabajadores."
+    },
+    {
+      "cve_alcaldia": "09004",
+      "servicio": "PERSONAL_ENFERMERIA",
+      "anio": 2029,
+      "texto_interpretacion_corta": "Para 2029 se estiman 1,654 personas; tendencia AUMENTO. No equivale a trabajadores."
+    },
+    {
+      "cve_alcaldia": "09004",
+      "servicio": "PERSONAL_ENFERMERIA",
+      "anio": 2031,
+      "texto_interpretacion_corta": "Para 2031 se estiman 1,784 personas; tendencia AUMENTO. No equivale a trabajadores."
+    },
+    {
+      "cve_alcaldia": "09004",
+      "servicio": "RESIDENCIAL",
+      "anio": 2026,
+      "texto_interpretacion_corta": "Para 2026 se estiman 230 personas; tendencia ESTABLE. Presión contra CAAS observada en 2020."
+    },
+    {
+      "cve_alcaldia": "09004",
+      "servicio": "RESIDENCIAL",
+      "anio": 2027,
+      "texto_interpretacion_corta": "Para 2027 se estiman 240 personas; tendencia AUMENTO. Presión contra CAAS observada en 2020."
+    },
+    {
+      "cve_alcaldia": "09004",
+      "servicio": "RESIDENCIAL",
+      "anio": 2029,
+      "texto_interpretacion_corta": "Para 2029 se estiman 260 personas; tendencia AUMENTO. Presión contra CAAS observada en 2020."
+    },
+    {
+      "cve_alcaldia": "09004",
+      "servicio": "RESIDENCIAL",
+      "anio": 2031,
+      "texto_interpretacion_corta": "Para 2031 se estiman 281 personas; tendencia AUMENTO. Presión contra CAAS observada en 2020."
+    },
+    {
+      "cve_alcaldia": "09005",
+      "servicio": "DIA_COMUNITARIO",
+      "anio": 2026,
+      "texto_interpretacion_corta": "Para 2026 se estiman 4,969 personas; tendencia ESTABLE. Modalidad diurna armonizada."
+    },
+    {
+      "cve_alcaldia": "09005",
+      "servicio": "DIA_COMUNITARIO",
+      "anio": 2027,
+      "texto_interpretacion_corta": "Para 2027 se estiman 5,141 personas; tendencia AUMENTO. Modalidad diurna armonizada."
+    },
+    {
+      "cve_alcaldia": "09005",
+      "servicio": "DIA_COMUNITARIO",
+      "anio": 2029,
+      "texto_interpretacion_corta": "Para 2029 se estiman 5,489 personas; tendencia AUMENTO. Modalidad diurna armonizada."
+    },
+    {
+      "cve_alcaldia": "09005",
+      "servicio": "DIA_COMUNITARIO",
+      "anio": 2031,
+      "texto_interpretacion_corta": "Para 2031 se estiman 5,843 personas; tendencia AUMENTO. Modalidad diurna armonizada."
+    },
+    {
+      "cve_alcaldia": "09005",
+      "servicio": "PERSONAL_ENFERMERIA",
+      "anio": 2026,
+      "texto_interpretacion_corta": "Para 2026 se estiman 13,864 personas; tendencia ESTABLE. No equivale a trabajadores."
+    },
+    {
+      "cve_alcaldia": "09005",
+      "servicio": "PERSONAL_ENFERMERIA",
+      "anio": 2027,
+      "texto_interpretacion_corta": "Para 2027 se estiman 14,340 personas; tendencia AUMENTO. No equivale a trabajadores."
+    },
+    {
+      "cve_alcaldia": "09005",
+      "servicio": "PERSONAL_ENFERMERIA",
+      "anio": 2029,
+      "texto_interpretacion_corta": "Para 2029 se estiman 15,303 personas; tendencia AUMENTO. No equivale a trabajadores."
+    },
+    {
+      "cve_alcaldia": "09005",
+      "servicio": "PERSONAL_ENFERMERIA",
+      "anio": 2031,
+      "texto_interpretacion_corta": "Para 2031 se estiman 16,280 personas; tendencia AUMENTO. No equivale a trabajadores."
+    },
+    {
+      "cve_alcaldia": "09005",
+      "servicio": "RESIDENCIAL",
+      "anio": 2026,
+      "texto_interpretacion_corta": "Para 2026 se estiman 2,244 personas; tendencia ESTABLE. Presión contra CAAS observada en 2020."
+    },
+    {
+      "cve_alcaldia": "09005",
+      "servicio": "RESIDENCIAL",
+      "anio": 2027,
+      "texto_interpretacion_corta": "Para 2027 se estiman 2,323 personas; tendencia AUMENTO. Presión contra CAAS observada en 2020."
+    },
+    {
+      "cve_alcaldia": "09005",
+      "servicio": "RESIDENCIAL",
+      "anio": 2029,
+      "texto_interpretacion_corta": "Para 2029 se estiman 2,481 personas; tendencia AUMENTO. Presión contra CAAS observada en 2020."
+    },
+    {
+      "cve_alcaldia": "09005",
+      "servicio": "RESIDENCIAL",
+      "anio": 2031,
+      "texto_interpretacion_corta": "Para 2031 se estiman 2,643 personas; tendencia AUMENTO. Presión contra CAAS observada en 2020."
+    },
+    {
+      "cve_alcaldia": "09006",
+      "servicio": "DIA_COMUNITARIO",
+      "anio": 2026,
+      "texto_interpretacion_corta": "Para 2026 se estiman 1,557 personas; tendencia ESTABLE. Modalidad diurna armonizada."
+    },
+    {
+      "cve_alcaldia": "09006",
+      "servicio": "DIA_COMUNITARIO",
+      "anio": 2027,
+      "texto_interpretacion_corta": "Para 2027 se estiman 1,616 personas; tendencia AUMENTO. Modalidad diurna armonizada."
+    },
+    {
+      "cve_alcaldia": "09006",
+      "servicio": "DIA_COMUNITARIO",
+      "anio": 2029,
+      "texto_interpretacion_corta": "Para 2029 se estiman 1,735 personas; tendencia AUMENTO. Modalidad diurna armonizada."
+    },
+    {
+      "cve_alcaldia": "09006",
+      "servicio": "DIA_COMUNITARIO",
+      "anio": 2031,
+      "texto_interpretacion_corta": "Para 2031 se estiman 1,859 personas; tendencia AUMENTO. Modalidad diurna armonizada."
+    },
+    {
+      "cve_alcaldia": "09006",
+      "servicio": "PERSONAL_ENFERMERIA",
+      "anio": 2026,
+      "texto_interpretacion_corta": "Para 2026 se estiman 4,379 personas; tendencia ESTABLE. No equivale a trabajadores."
+    },
+    {
+      "cve_alcaldia": "09006",
+      "servicio": "PERSONAL_ENFERMERIA",
+      "anio": 2027,
+      "texto_interpretacion_corta": "Para 2027 se estiman 4,542 personas; tendencia AUMENTO. No equivale a trabajadores."
+    },
+    {
+      "cve_alcaldia": "09006",
+      "servicio": "PERSONAL_ENFERMERIA",
+      "anio": 2029,
+      "texto_interpretacion_corta": "Para 2029 se estiman 4,874 personas; tendencia AUMENTO. No equivale a trabajadores."
+    },
+    {
+      "cve_alcaldia": "09006",
+      "servicio": "PERSONAL_ENFERMERIA",
+      "anio": 2031,
+      "texto_interpretacion_corta": "Para 2031 se estiman 5,216 personas; tendencia AUMENTO. No equivale a trabajadores."
+    },
+    {
+      "cve_alcaldia": "09006",
+      "servicio": "RESIDENCIAL",
+      "anio": 2026,
+      "texto_interpretacion_corta": "Para 2026 se estiman 698 personas; tendencia ESTABLE. Presión contra CAAS observada en 2020."
+    },
+    {
+      "cve_alcaldia": "09006",
+      "servicio": "RESIDENCIAL",
+      "anio": 2027,
+      "texto_interpretacion_corta": "Para 2027 se estiman 725 personas; tendencia AUMENTO. Presión contra CAAS observada en 2020."
+    },
+    {
+      "cve_alcaldia": "09006",
+      "servicio": "RESIDENCIAL",
+      "anio": 2029,
+      "texto_interpretacion_corta": "Para 2029 se estiman 779 personas; tendencia AUMENTO. Presión contra CAAS observada en 2020."
+    },
+    {
+      "cve_alcaldia": "09006",
+      "servicio": "RESIDENCIAL",
+      "anio": 2031,
+      "texto_interpretacion_corta": "Para 2031 se estiman 835 personas; tendencia AUMENTO. Presión contra CAAS observada en 2020."
+    },
+    {
+      "cve_alcaldia": "09007",
+      "servicio": "DIA_COMUNITARIO",
+      "anio": 2026,
+      "texto_interpretacion_corta": "Para 2026 se estiman 5,710 personas; tendencia ESTABLE. Modalidad diurna armonizada."
+    },
+    {
+      "cve_alcaldia": "09007",
+      "servicio": "DIA_COMUNITARIO",
+      "anio": 2027,
+      "texto_interpretacion_corta": "Para 2027 se estiman 5,919 personas; tendencia AUMENTO. Modalidad diurna armonizada."
+    },
+    {
+      "cve_alcaldia": "09007",
+      "servicio": "DIA_COMUNITARIO",
+      "anio": 2029,
+      "texto_interpretacion_corta": "Para 2029 se estiman 6,340 personas; tendencia AUMENTO. Modalidad diurna armonizada."
+    },
+    {
+      "cve_alcaldia": "09007",
+      "servicio": "DIA_COMUNITARIO",
+      "anio": 2031,
+      "texto_interpretacion_corta": "Para 2031 se estiman 6,764 personas; tendencia AUMENTO. Modalidad diurna armonizada."
+    },
+    {
+      "cve_alcaldia": "09007",
+      "servicio": "PERSONAL_ENFERMERIA",
+      "anio": 2026,
+      "texto_interpretacion_corta": "Para 2026 se estiman 16,052 personas; tendencia ESTABLE. No equivale a trabajadores."
+    },
+    {
+      "cve_alcaldia": "09007",
+      "servicio": "PERSONAL_ENFERMERIA",
+      "anio": 2027,
+      "texto_interpretacion_corta": "Para 2027 se estiman 16,636 personas; tendencia AUMENTO. No equivale a trabajadores."
+    },
+    {
+      "cve_alcaldia": "09007",
+      "servicio": "PERSONAL_ENFERMERIA",
+      "anio": 2029,
+      "texto_interpretacion_corta": "Para 2029 se estiman 17,812 personas; tendencia AUMENTO. No equivale a trabajadores."
+    },
+    {
+      "cve_alcaldia": "09007",
+      "servicio": "PERSONAL_ENFERMERIA",
+      "anio": 2031,
+      "texto_interpretacion_corta": "Para 2031 se estiman 18,996 personas; tendencia AUMENTO. No equivale a trabajadores."
+    },
+    {
+      "cve_alcaldia": "09007",
+      "servicio": "RESIDENCIAL",
+      "anio": 2026,
+      "texto_interpretacion_corta": "Para 2026 se estiman 2,562 personas; tendencia ESTABLE. Presión contra CAAS observada en 2020."
+    },
+    {
+      "cve_alcaldia": "09007",
+      "servicio": "RESIDENCIAL",
+      "anio": 2027,
+      "texto_interpretacion_corta": "Para 2027 se estiman 2,656 personas; tendencia AUMENTO. Presión contra CAAS observada en 2020."
+    },
+    {
+      "cve_alcaldia": "09007",
+      "servicio": "RESIDENCIAL",
+      "anio": 2029,
+      "texto_interpretacion_corta": "Para 2029 se estiman 2,846 personas; tendencia AUMENTO. Presión contra CAAS observada en 2020."
+    },
+    {
+      "cve_alcaldia": "09007",
+      "servicio": "RESIDENCIAL",
+      "anio": 2031,
+      "texto_interpretacion_corta": "Para 2031 se estiman 3,037 personas; tendencia AUMENTO. Presión contra CAAS observada en 2020."
+    },
+    {
+      "cve_alcaldia": "09008",
+      "servicio": "DIA_COMUNITARIO",
+      "anio": 2026,
+      "texto_interpretacion_corta": "Para 2026 se estiman 819 personas; tendencia ESTABLE. Modalidad diurna armonizada."
+    },
+    {
+      "cve_alcaldia": "09008",
+      "servicio": "DIA_COMUNITARIO",
+      "anio": 2027,
+      "texto_interpretacion_corta": "Para 2027 se estiman 850 personas; tendencia AUMENTO. Modalidad diurna armonizada."
+    },
+    {
+      "cve_alcaldia": "09008",
+      "servicio": "DIA_COMUNITARIO",
+      "anio": 2029,
+      "texto_interpretacion_corta": "Para 2029 se estiman 915 personas; tendencia AUMENTO. Modalidad diurna armonizada."
+    },
+    {
+      "cve_alcaldia": "09008",
+      "servicio": "DIA_COMUNITARIO",
+      "anio": 2031,
+      "texto_interpretacion_corta": "Para 2031 se estiman 982 personas; tendencia AUMENTO. Modalidad diurna armonizada."
+    },
+    {
+      "cve_alcaldia": "09008",
+      "servicio": "PERSONAL_ENFERMERIA",
+      "anio": 2026,
+      "texto_interpretacion_corta": "Para 2026 se estiman 2,305 personas; tendencia ESTABLE. No equivale a trabajadores."
+    },
+    {
+      "cve_alcaldia": "09008",
+      "servicio": "PERSONAL_ENFERMERIA",
+      "anio": 2027,
+      "texto_interpretacion_corta": "Para 2027 se estiman 2,394 personas; tendencia AUMENTO. No equivale a trabajadores."
+    },
+    {
+      "cve_alcaldia": "09008",
+      "servicio": "PERSONAL_ENFERMERIA",
+      "anio": 2029,
+      "texto_interpretacion_corta": "Para 2029 se estiman 2,575 personas; tendencia AUMENTO. No equivale a trabajadores."
+    },
+    {
+      "cve_alcaldia": "09008",
+      "servicio": "PERSONAL_ENFERMERIA",
+      "anio": 2031,
+      "texto_interpretacion_corta": "Para 2031 se estiman 2,761 personas; tendencia AUMENTO. No equivale a trabajadores."
+    },
+    {
+      "cve_alcaldia": "09008",
+      "servicio": "RESIDENCIAL",
+      "anio": 2026,
+      "texto_interpretacion_corta": "Para 2026 se estiman 367 personas; tendencia ESTABLE. Presión contra CAAS observada en 2020."
+    },
+    {
+      "cve_alcaldia": "09008",
+      "servicio": "RESIDENCIAL",
+      "anio": 2027,
+      "texto_interpretacion_corta": "Para 2027 se estiman 381 personas; tendencia AUMENTO. Presión contra CAAS observada en 2020."
+    },
+    {
+      "cve_alcaldia": "09008",
+      "servicio": "RESIDENCIAL",
+      "anio": 2029,
+      "texto_interpretacion_corta": "Para 2029 se estiman 411 personas; tendencia AUMENTO. Presión contra CAAS observada en 2020."
+    },
+    {
+      "cve_alcaldia": "09008",
+      "servicio": "RESIDENCIAL",
+      "anio": 2031,
+      "texto_interpretacion_corta": "Para 2031 se estiman 441 personas; tendencia AUMENTO. Presión contra CAAS observada en 2020."
+    },
+    {
+      "cve_alcaldia": "09009",
+      "servicio": "DIA_COMUNITARIO",
+      "anio": 2026,
+      "texto_interpretacion_corta": "Para 2026 se estiman 437 personas; tendencia ESTABLE. Modalidad diurna armonizada."
+    },
+    {
+      "cve_alcaldia": "09009",
+      "servicio": "DIA_COMUNITARIO",
+      "anio": 2027,
+      "texto_interpretacion_corta": "Para 2027 se estiman 451 personas; tendencia AUMENTO. Modalidad diurna armonizada."
+    },
+    {
+      "cve_alcaldia": "09009",
+      "servicio": "DIA_COMUNITARIO",
+      "anio": 2029,
+      "texto_interpretacion_corta": "Para 2029 se estiman 479 personas; tendencia AUMENTO. Modalidad diurna armonizada."
+    },
+    {
+      "cve_alcaldia": "09009",
+      "servicio": "DIA_COMUNITARIO",
+      "anio": 2031,
+      "texto_interpretacion_corta": "Para 2031 se estiman 508 personas; tendencia AUMENTO. Modalidad diurna armonizada."
+    },
+    {
+      "cve_alcaldia": "09009",
+      "servicio": "PERSONAL_ENFERMERIA",
+      "anio": 2026,
+      "texto_interpretacion_corta": "Para 2026 se estiman 1,210 personas; tendencia ESTABLE. No equivale a trabajadores."
+    },
+    {
+      "cve_alcaldia": "09009",
+      "servicio": "PERSONAL_ENFERMERIA",
+      "anio": 2027,
+      "texto_interpretacion_corta": "Para 2027 se estiman 1,248 personas; tendencia AUMENTO. No equivale a trabajadores."
+    },
+    {
+      "cve_alcaldia": "09009",
+      "servicio": "PERSONAL_ENFERMERIA",
+      "anio": 2029,
+      "texto_interpretacion_corta": "Para 2029 se estiman 1,325 personas; tendencia AUMENTO. No equivale a trabajadores."
+    },
+    {
+      "cve_alcaldia": "09009",
+      "servicio": "PERSONAL_ENFERMERIA",
+      "anio": 2031,
+      "texto_interpretacion_corta": "Para 2031 se estiman 1,404 personas; tendencia AUMENTO. No equivale a trabajadores."
+    },
+    {
+      "cve_alcaldia": "09009",
+      "servicio": "RESIDENCIAL",
+      "anio": 2026,
+      "texto_interpretacion_corta": "Para 2026 se estiman 199 personas; tendencia ESTABLE. Presión contra CAAS observada en 2020."
+    },
+    {
+      "cve_alcaldia": "09009",
+      "servicio": "RESIDENCIAL",
+      "anio": 2027,
+      "texto_interpretacion_corta": "Para 2027 se estiman 205 personas; tendencia AUMENTO. Presión contra CAAS observada en 2020."
+    },
+    {
+      "cve_alcaldia": "09009",
+      "servicio": "RESIDENCIAL",
+      "anio": 2029,
+      "texto_interpretacion_corta": "Para 2029 se estiman 218 personas; tendencia AUMENTO. Presión contra CAAS observada en 2020."
+    },
+    {
+      "cve_alcaldia": "09009",
+      "servicio": "RESIDENCIAL",
+      "anio": 2031,
+      "texto_interpretacion_corta": "Para 2031 se estiman 231 personas; tendencia AUMENTO. Presión contra CAAS observada en 2020."
+    },
+    {
+      "cve_alcaldia": "09010",
+      "servicio": "DIA_COMUNITARIO",
+      "anio": 2026,
+      "texto_interpretacion_corta": "Para 2026 se estiman 2,620 personas; tendencia ESTABLE. Modalidad diurna armonizada."
+    },
+    {
+      "cve_alcaldia": "09010",
+      "servicio": "DIA_COMUNITARIO",
+      "anio": 2027,
+      "texto_interpretacion_corta": "Para 2027 se estiman 2,721 personas; tendencia AUMENTO. Modalidad diurna armonizada."
+    },
+    {
+      "cve_alcaldia": "09010",
+      "servicio": "DIA_COMUNITARIO",
+      "anio": 2029,
+      "texto_interpretacion_corta": "Para 2029 se estiman 2,928 personas; tendencia AUMENTO. Modalidad diurna armonizada."
+    },
+    {
+      "cve_alcaldia": "09010",
+      "servicio": "DIA_COMUNITARIO",
+      "anio": 2031,
+      "texto_interpretacion_corta": "Para 2031 se estiman 3,142 personas; tendencia AUMENTO. Modalidad diurna armonizada."
+    },
+    {
+      "cve_alcaldia": "09010",
+      "servicio": "PERSONAL_ENFERMERIA",
+      "anio": 2026,
+      "texto_interpretacion_corta": "Para 2026 se estiman 7,384 personas; tendencia ESTABLE. No equivale a trabajadores."
+    },
+    {
+      "cve_alcaldia": "09010",
+      "servicio": "PERSONAL_ENFERMERIA",
+      "anio": 2027,
+      "texto_interpretacion_corta": "Para 2027 se estiman 7,668 personas; tendencia AUMENTO. No equivale a trabajadores."
+    },
+    {
+      "cve_alcaldia": "09010",
+      "servicio": "PERSONAL_ENFERMERIA",
+      "anio": 2029,
+      "texto_interpretacion_corta": "Para 2029 se estiman 8,247 personas; tendencia AUMENTO. No equivale a trabajadores."
+    },
+    {
+      "cve_alcaldia": "09010",
+      "servicio": "PERSONAL_ENFERMERIA",
+      "anio": 2031,
+      "texto_interpretacion_corta": "Para 2031 se estiman 8,842 personas; tendencia AUMENTO. No equivale a trabajadores."
+    },
+    {
+      "cve_alcaldia": "09010",
+      "servicio": "RESIDENCIAL",
+      "anio": 2026,
+      "texto_interpretacion_corta": "Para 2026 se estiman 1,172 personas; tendencia ESTABLE. Presión contra CAAS observada en 2020."
+    },
+    {
+      "cve_alcaldia": "09010",
+      "servicio": "RESIDENCIAL",
+      "anio": 2027,
+      "texto_interpretacion_corta": "Para 2027 se estiman 1,218 personas; tendencia AUMENTO. Presión contra CAAS observada en 2020."
+    },
+    {
+      "cve_alcaldia": "09010",
+      "servicio": "RESIDENCIAL",
+      "anio": 2029,
+      "texto_interpretacion_corta": "Para 2029 se estiman 1,312 personas; tendencia AUMENTO. Presión contra CAAS observada en 2020."
+    },
+    {
+      "cve_alcaldia": "09010",
+      "servicio": "RESIDENCIAL",
+      "anio": 2031,
+      "texto_interpretacion_corta": "Para 2031 se estiman 1,408 personas; tendencia AUMENTO. Presión contra CAAS observada en 2020."
+    },
+    {
+      "cve_alcaldia": "09011",
+      "servicio": "DIA_COMUNITARIO",
+      "anio": 2026,
+      "texto_interpretacion_corta": "Para 2026 se estiman 1,031 personas; tendencia ESTABLE. Modalidad diurna armonizada."
+    },
+    {
+      "cve_alcaldia": "09011",
+      "servicio": "DIA_COMUNITARIO",
+      "anio": 2027,
+      "texto_interpretacion_corta": "Para 2027 se estiman 1,066 personas; tendencia AUMENTO. Modalidad diurna armonizada."
+    },
+    {
+      "cve_alcaldia": "09011",
+      "servicio": "DIA_COMUNITARIO",
+      "anio": 2029,
+      "texto_interpretacion_corta": "Para 2029 se estiman 1,135 personas; tendencia AUMENTO. Modalidad diurna armonizada."
+    },
+    {
+      "cve_alcaldia": "09011",
+      "servicio": "DIA_COMUNITARIO",
+      "anio": 2031,
+      "texto_interpretacion_corta": "Para 2031 se estiman 1,205 personas; tendencia AUMENTO. Modalidad diurna armonizada."
+    },
+    {
+      "cve_alcaldia": "09011",
+      "servicio": "PERSONAL_ENFERMERIA",
+      "anio": 2026,
+      "texto_interpretacion_corta": "Para 2026 se estiman 2,890 personas; tendencia ESTABLE. No equivale a trabajadores."
+    },
+    {
+      "cve_alcaldia": "09011",
+      "servicio": "PERSONAL_ENFERMERIA",
+      "anio": 2027,
+      "texto_interpretacion_corta": "Para 2027 se estiman 2,988 personas; tendencia AUMENTO. No equivale a trabajadores."
+    },
+    {
+      "cve_alcaldia": "09011",
+      "servicio": "PERSONAL_ENFERMERIA",
+      "anio": 2029,
+      "texto_interpretacion_corta": "Para 2029 se estiman 3,183 personas; tendencia AUMENTO. No equivale a trabajadores."
+    },
+    {
+      "cve_alcaldia": "09011",
+      "servicio": "PERSONAL_ENFERMERIA",
+      "anio": 2031,
+      "texto_interpretacion_corta": "Para 2031 se estiman 3,377 personas; tendencia AUMENTO. No equivale a trabajadores."
+    },
+    {
+      "cve_alcaldia": "09011",
+      "servicio": "RESIDENCIAL",
+      "anio": 2026,
+      "texto_interpretacion_corta": "Para 2026 se estiman 463 personas; tendencia ESTABLE. Presión contra CAAS observada en 2020."
+    },
+    {
+      "cve_alcaldia": "09011",
+      "servicio": "RESIDENCIAL",
+      "anio": 2027,
+      "texto_interpretacion_corta": "Para 2027 se estiman 479 personas; tendencia AUMENTO. Presión contra CAAS observada en 2020."
+    },
+    {
+      "cve_alcaldia": "09011",
+      "servicio": "RESIDENCIAL",
+      "anio": 2029,
+      "texto_interpretacion_corta": "Para 2029 se estiman 511 personas; tendencia AUMENTO. Presión contra CAAS observada en 2020."
+    },
+    {
+      "cve_alcaldia": "09011",
+      "servicio": "RESIDENCIAL",
+      "anio": 2031,
+      "texto_interpretacion_corta": "Para 2031 se estiman 542 personas; tendencia AUMENTO. Presión contra CAAS observada en 2020."
+    },
+    {
+      "cve_alcaldia": "09012",
+      "servicio": "DIA_COMUNITARIO",
+      "anio": 2026,
+      "texto_interpretacion_corta": "Para 2026 se estiman 2,213 personas; tendencia ESTABLE. Modalidad diurna armonizada."
+    },
+    {
+      "cve_alcaldia": "09012",
+      "servicio": "DIA_COMUNITARIO",
+      "anio": 2027,
+      "texto_interpretacion_corta": "Para 2027 se estiman 2,309 personas; tendencia AUMENTO. Modalidad diurna armonizada."
+    },
+    {
+      "cve_alcaldia": "09012",
+      "servicio": "DIA_COMUNITARIO",
+      "anio": 2029,
+      "texto_interpretacion_corta": "Para 2029 se estiman 2,506 personas; tendencia AUMENTO. Modalidad diurna armonizada."
+    },
+    {
+      "cve_alcaldia": "09012",
+      "servicio": "DIA_COMUNITARIO",
+      "anio": 2031,
+      "texto_interpretacion_corta": "Para 2031 se estiman 2,709 personas; tendencia AUMENTO. Modalidad diurna armonizada."
+    },
+    {
+      "cve_alcaldia": "09012",
+      "servicio": "PERSONAL_ENFERMERIA",
+      "anio": 2026,
+      "texto_interpretacion_corta": "Para 2026 se estiman 6,278 personas; tendencia ESTABLE. No equivale a trabajadores."
+    },
+    {
+      "cve_alcaldia": "09012",
+      "servicio": "PERSONAL_ENFERMERIA",
+      "anio": 2027,
+      "texto_interpretacion_corta": "Para 2027 se estiman 6,550 personas; tendencia AUMENTO. No equivale a trabajadores."
+    },
+    {
+      "cve_alcaldia": "09012",
+      "servicio": "PERSONAL_ENFERMERIA",
+      "anio": 2029,
+      "texto_interpretacion_corta": "Para 2029 se estiman 7,108 personas; tendencia AUMENTO. No equivale a trabajadores."
+    },
+    {
+      "cve_alcaldia": "09012",
+      "servicio": "PERSONAL_ENFERMERIA",
+      "anio": 2031,
+      "texto_interpretacion_corta": "Para 2031 se estiman 7,679 personas; tendencia AUMENTO. No equivale a trabajadores."
+    },
+    {
+      "cve_alcaldia": "09012",
+      "servicio": "RESIDENCIAL",
+      "anio": 2026,
+      "texto_interpretacion_corta": "Para 2026 se estiman 984 personas; tendencia ESTABLE. Presión contra CAAS observada en 2020."
+    },
+    {
+      "cve_alcaldia": "09012",
+      "servicio": "RESIDENCIAL",
+      "anio": 2027,
+      "texto_interpretacion_corta": "Para 2027 se estiman 1,027 personas; tendencia AUMENTO. Presión contra CAAS observada en 2020."
+    },
+    {
+      "cve_alcaldia": "09012",
+      "servicio": "RESIDENCIAL",
+      "anio": 2029,
+      "texto_interpretacion_corta": "Para 2029 se estiman 1,115 personas; tendencia AUMENTO. Presión contra CAAS observada en 2020."
+    },
+    {
+      "cve_alcaldia": "09012",
+      "servicio": "RESIDENCIAL",
+      "anio": 2031,
+      "texto_interpretacion_corta": "Para 2031 se estiman 1,206 personas; tendencia AUMENTO. Presión contra CAAS observada en 2020."
+    },
+    {
+      "cve_alcaldia": "09013",
+      "servicio": "DIA_COMUNITARIO",
+      "anio": 2026,
+      "texto_interpretacion_corta": "Para 2026 se estiman 1,300 personas; tendencia ESTABLE. Modalidad diurna armonizada."
+    },
+    {
+      "cve_alcaldia": "09013",
+      "servicio": "DIA_COMUNITARIO",
+      "anio": 2027,
+      "texto_interpretacion_corta": "Para 2027 se estiman 1,342 personas; tendencia AUMENTO. Modalidad diurna armonizada."
+    },
+    {
+      "cve_alcaldia": "09013",
+      "servicio": "DIA_COMUNITARIO",
+      "anio": 2029,
+      "texto_interpretacion_corta": "Para 2029 se estiman 1,426 personas; tendencia AUMENTO. Modalidad diurna armonizada."
+    },
+    {
+      "cve_alcaldia": "09013",
+      "servicio": "DIA_COMUNITARIO",
+      "anio": 2031,
+      "texto_interpretacion_corta": "Para 2031 se estiman 1,510 personas; tendencia AUMENTO. Modalidad diurna armonizada."
+    },
+    {
+      "cve_alcaldia": "09013",
+      "servicio": "PERSONAL_ENFERMERIA",
+      "anio": 2026,
+      "texto_interpretacion_corta": "Para 2026 se estiman 3,657 personas; tendencia ESTABLE. No equivale a trabajadores."
+    },
+    {
+      "cve_alcaldia": "09013",
+      "servicio": "PERSONAL_ENFERMERIA",
+      "anio": 2027,
+      "texto_interpretacion_corta": "Para 2027 se estiman 3,775 personas; tendencia AUMENTO. No equivale a trabajadores."
+    },
+    {
+      "cve_alcaldia": "09013",
+      "servicio": "PERSONAL_ENFERMERIA",
+      "anio": 2029,
+      "texto_interpretacion_corta": "Para 2029 se estiman 4,011 personas; tendencia AUMENTO. No equivale a trabajadores."
+    },
+    {
+      "cve_alcaldia": "09013",
+      "servicio": "PERSONAL_ENFERMERIA",
+      "anio": 2031,
+      "texto_interpretacion_corta": "Para 2031 se estiman 4,245 personas; tendencia AUMENTO. No equivale a trabajadores."
+    },
+    {
+      "cve_alcaldia": "09013",
+      "servicio": "RESIDENCIAL",
+      "anio": 2026,
+      "texto_interpretacion_corta": "Para 2026 se estiman 583 personas; tendencia ESTABLE. Presión contra CAAS observada en 2020."
+    },
+    {
+      "cve_alcaldia": "09013",
+      "servicio": "RESIDENCIAL",
+      "anio": 2027,
+      "texto_interpretacion_corta": "Para 2027 se estiman 602 personas; tendencia AUMENTO. Presión contra CAAS observada en 2020."
+    },
+    {
+      "cve_alcaldia": "09013",
+      "servicio": "RESIDENCIAL",
+      "anio": 2029,
+      "texto_interpretacion_corta": "Para 2029 se estiman 639 personas; tendencia AUMENTO. Presión contra CAAS observada en 2020."
+    },
+    {
+      "cve_alcaldia": "09013",
+      "servicio": "RESIDENCIAL",
+      "anio": 2031,
+      "texto_interpretacion_corta": "Para 2031 se estiman 677 personas; tendencia AUMENTO. Presión contra CAAS observada en 2020."
+    },
+    {
+      "cve_alcaldia": "09014",
+      "servicio": "DIA_COMUNITARIO",
+      "anio": 2026,
+      "texto_interpretacion_corta": "Para 2026 se estiman 1,614 personas; tendencia ESTABLE. Modalidad diurna armonizada."
+    },
+    {
+      "cve_alcaldia": "09014",
+      "servicio": "DIA_COMUNITARIO",
+      "anio": 2027,
+      "texto_interpretacion_corta": "Para 2027 se estiman 1,665 personas; tendencia AUMENTO. Modalidad diurna armonizada."
+    },
+    {
+      "cve_alcaldia": "09014",
+      "servicio": "DIA_COMUNITARIO",
+      "anio": 2029,
+      "texto_interpretacion_corta": "Para 2029 se estiman 1,771 personas; tendencia AUMENTO. Modalidad diurna armonizada."
+    },
+    {
+      "cve_alcaldia": "09014",
+      "servicio": "DIA_COMUNITARIO",
+      "anio": 2031,
+      "texto_interpretacion_corta": "Para 2031 se estiman 1,881 personas; tendencia AUMENTO. Modalidad diurna armonizada."
+    },
+    {
+      "cve_alcaldia": "09014",
+      "servicio": "PERSONAL_ENFERMERIA",
+      "anio": 2026,
+      "texto_interpretacion_corta": "Para 2026 se estiman 4,606 personas; tendencia ESTABLE. No equivale a trabajadores."
+    },
+    {
+      "cve_alcaldia": "09014",
+      "servicio": "PERSONAL_ENFERMERIA",
+      "anio": 2027,
+      "texto_interpretacion_corta": "Para 2027 se estiman 4,751 personas; tendencia AUMENTO. No equivale a trabajadores."
+    },
+    {
+      "cve_alcaldia": "09014",
+      "servicio": "PERSONAL_ENFERMERIA",
+      "anio": 2029,
+      "texto_interpretacion_corta": "Para 2029 se estiman 5,048 personas; tendencia AUMENTO. No equivale a trabajadores."
+    },
+    {
+      "cve_alcaldia": "09014",
+      "servicio": "PERSONAL_ENFERMERIA",
+      "anio": 2031,
+      "texto_interpretacion_corta": "Para 2031 se estiman 5,355 personas; tendencia AUMENTO. No equivale a trabajadores."
+    },
+    {
+      "cve_alcaldia": "09014",
+      "servicio": "RESIDENCIAL",
+      "anio": 2026,
+      "texto_interpretacion_corta": "Para 2026 se estiman 714 personas; tendencia ESTABLE. Presión contra CAAS observada en 2020."
+    },
+    {
+      "cve_alcaldia": "09014",
+      "servicio": "RESIDENCIAL",
+      "anio": 2027,
+      "texto_interpretacion_corta": "Para 2027 se estiman 737 personas; tendencia AUMENTO. Presión contra CAAS observada en 2020."
+    },
+    {
+      "cve_alcaldia": "09014",
+      "servicio": "RESIDENCIAL",
+      "anio": 2029,
+      "texto_interpretacion_corta": "Para 2029 se estiman 785 personas; tendencia AUMENTO. Presión contra CAAS observada en 2020."
+    },
+    {
+      "cve_alcaldia": "09014",
+      "servicio": "RESIDENCIAL",
+      "anio": 2031,
+      "texto_interpretacion_corta": "Para 2031 se estiman 834 personas; tendencia AUMENTO. Presión contra CAAS observada en 2020."
+    },
+    {
+      "cve_alcaldia": "09015",
+      "servicio": "DIA_COMUNITARIO",
+      "anio": 2026,
+      "texto_interpretacion_corta": "Para 2026 se estiman 1,701 personas; tendencia ESTABLE. Modalidad diurna armonizada."
+    },
+    {
+      "cve_alcaldia": "09015",
+      "servicio": "DIA_COMUNITARIO",
+      "anio": 2027,
+      "texto_interpretacion_corta": "Para 2027 se estiman 1,732 personas; tendencia ESTABLE. Modalidad diurna armonizada."
+    },
+    {
+      "cve_alcaldia": "09015",
+      "servicio": "DIA_COMUNITARIO",
+      "anio": 2029,
+      "texto_interpretacion_corta": "Para 2029 se estiman 1,792 personas; tendencia AUMENTO. Modalidad diurna armonizada."
+    },
+    {
+      "cve_alcaldia": "09015",
+      "servicio": "DIA_COMUNITARIO",
+      "anio": 2031,
+      "texto_interpretacion_corta": "Para 2031 se estiman 1,851 personas; tendencia AUMENTO. Modalidad diurna armonizada."
+    },
+    {
+      "cve_alcaldia": "09015",
+      "servicio": "PERSONAL_ENFERMERIA",
+      "anio": 2026,
+      "texto_interpretacion_corta": "Para 2026 se estiman 4,815 personas; tendencia ESTABLE. No equivale a trabajadores."
+    },
+    {
+      "cve_alcaldia": "09015",
+      "servicio": "PERSONAL_ENFERMERIA",
+      "anio": 2027,
+      "texto_interpretacion_corta": "Para 2027 se estiman 4,900 personas; tendencia ESTABLE. No equivale a trabajadores."
+    },
+    {
+      "cve_alcaldia": "09015",
+      "servicio": "PERSONAL_ENFERMERIA",
+      "anio": 2029,
+      "texto_interpretacion_corta": "Para 2029 se estiman 5,069 personas; tendencia AUMENTO. No equivale a trabajadores."
+    },
+    {
+      "cve_alcaldia": "09015",
+      "servicio": "PERSONAL_ENFERMERIA",
+      "anio": 2031,
+      "texto_interpretacion_corta": "Para 2031 se estiman 5,232 personas; tendencia AUMENTO. No equivale a trabajadores."
+    },
+    {
+      "cve_alcaldia": "09015",
+      "servicio": "RESIDENCIAL",
+      "anio": 2026,
+      "texto_interpretacion_corta": "Para 2026 se estiman 758 personas; tendencia ESTABLE. Presión contra CAAS observada en 2020."
+    },
+    {
+      "cve_alcaldia": "09015",
+      "servicio": "RESIDENCIAL",
+      "anio": 2027,
+      "texto_interpretacion_corta": "Para 2027 se estiman 772 personas; tendencia ESTABLE. Presión contra CAAS observada en 2020."
+    },
+    {
+      "cve_alcaldia": "09015",
+      "servicio": "RESIDENCIAL",
+      "anio": 2029,
+      "texto_interpretacion_corta": "Para 2029 se estiman 799 personas; tendencia AUMENTO. Presión contra CAAS observada en 2020."
+    },
+    {
+      "cve_alcaldia": "09015",
+      "servicio": "RESIDENCIAL",
+      "anio": 2031,
+      "texto_interpretacion_corta": "Para 2031 se estiman 826 personas; tendencia AUMENTO. Presión contra CAAS observada en 2020."
+    },
+    {
+      "cve_alcaldia": "09016",
+      "servicio": "DIA_COMUNITARIO",
+      "anio": 2026,
+      "texto_interpretacion_corta": "Para 2026 se estiman 1,277 personas; tendencia ESTABLE. Modalidad diurna armonizada."
+    },
+    {
+      "cve_alcaldia": "09016",
+      "servicio": "DIA_COMUNITARIO",
+      "anio": 2027,
+      "texto_interpretacion_corta": "Para 2027 se estiman 1,311 personas; tendencia ESTABLE. Modalidad diurna armonizada."
+    },
+    {
+      "cve_alcaldia": "09016",
+      "servicio": "DIA_COMUNITARIO",
+      "anio": 2029,
+      "texto_interpretacion_corta": "Para 2029 se estiman 1,379 personas; tendencia AUMENTO. Modalidad diurna armonizada."
+    },
+    {
+      "cve_alcaldia": "09016",
+      "servicio": "DIA_COMUNITARIO",
+      "anio": 2031,
+      "texto_interpretacion_corta": "Para 2031 se estiman 1,447 personas; tendencia AUMENTO. Modalidad diurna armonizada."
+    },
+    {
+      "cve_alcaldia": "09016",
+      "servicio": "PERSONAL_ENFERMERIA",
+      "anio": 2026,
+      "texto_interpretacion_corta": "Para 2026 se estiman 3,641 personas; tendencia ESTABLE. No equivale a trabajadores."
+    },
+    {
+      "cve_alcaldia": "09016",
+      "servicio": "PERSONAL_ENFERMERIA",
+      "anio": 2027,
+      "texto_interpretacion_corta": "Para 2027 se estiman 3,735 personas; tendencia ESTABLE. No equivale a trabajadores."
+    },
+    {
+      "cve_alcaldia": "09016",
+      "servicio": "PERSONAL_ENFERMERIA",
+      "anio": 2029,
+      "texto_interpretacion_corta": "Para 2029 se estiman 3,926 personas; tendencia AUMENTO. No equivale a trabajadores."
+    },
+    {
+      "cve_alcaldia": "09016",
+      "servicio": "PERSONAL_ENFERMERIA",
+      "anio": 2031,
+      "texto_interpretacion_corta": "Para 2031 se estiman 4,116 personas; tendencia AUMENTO. No equivale a trabajadores."
+    },
+    {
+      "cve_alcaldia": "09016",
+      "servicio": "RESIDENCIAL",
+      "anio": 2026,
+      "texto_interpretacion_corta": "Para 2026 se estiman 566 personas; tendencia ESTABLE. Presión contra CAAS observada en 2020."
+    },
+    {
+      "cve_alcaldia": "09016",
+      "servicio": "RESIDENCIAL",
+      "anio": 2027,
+      "texto_interpretacion_corta": "Para 2027 se estiman 581 personas; tendencia ESTABLE. Presión contra CAAS observada en 2020."
+    },
+    {
+      "cve_alcaldia": "09016",
+      "servicio": "RESIDENCIAL",
+      "anio": 2029,
+      "texto_interpretacion_corta": "Para 2029 se estiman 611 personas; tendencia AUMENTO. Presión contra CAAS observada en 2020."
+    },
+    {
+      "cve_alcaldia": "09016",
+      "servicio": "RESIDENCIAL",
+      "anio": 2031,
+      "texto_interpretacion_corta": "Para 2031 se estiman 642 personas; tendencia AUMENTO. Presión contra CAAS observada en 2020."
+    },
+    {
+      "cve_alcaldia": "09017",
+      "servicio": "DIA_COMUNITARIO",
+      "anio": 2026,
+      "texto_interpretacion_corta": "Para 2026 se estiman 1,601 personas; tendencia ESTABLE. Modalidad diurna armonizada."
+    },
+    {
+      "cve_alcaldia": "09017",
+      "servicio": "DIA_COMUNITARIO",
+      "anio": 2027,
+      "texto_interpretacion_corta": "Para 2027 se estiman 1,652 personas; tendencia AUMENTO. Modalidad diurna armonizada."
+    },
+    {
+      "cve_alcaldia": "09017",
+      "servicio": "DIA_COMUNITARIO",
+      "anio": 2029,
+      "texto_interpretacion_corta": "Para 2029 se estiman 1,756 personas; tendencia AUMENTO. Modalidad diurna armonizada."
+    },
+    {
+      "cve_alcaldia": "09017",
+      "servicio": "DIA_COMUNITARIO",
+      "anio": 2031,
+      "texto_interpretacion_corta": "Para 2031 se estiman 1,860 personas; tendencia AUMENTO. Modalidad diurna armonizada."
+    },
+    {
+      "cve_alcaldia": "09017",
+      "servicio": "PERSONAL_ENFERMERIA",
+      "anio": 2026,
+      "texto_interpretacion_corta": "Para 2026 se estiman 4,521 personas; tendencia ESTABLE. No equivale a trabajadores."
+    },
+    {
+      "cve_alcaldia": "09017",
+      "servicio": "PERSONAL_ENFERMERIA",
+      "anio": 2027,
+      "texto_interpretacion_corta": "Para 2027 se estiman 4,664 personas; tendencia AUMENTO. No equivale a trabajadores."
+    },
+    {
+      "cve_alcaldia": "09017",
+      "servicio": "PERSONAL_ENFERMERIA",
+      "anio": 2029,
+      "texto_interpretacion_corta": "Para 2029 se estiman 4,951 personas; tendencia AUMENTO. No equivale a trabajadores."
+    },
+    {
+      "cve_alcaldia": "09017",
+      "servicio": "PERSONAL_ENFERMERIA",
+      "anio": 2031,
+      "texto_interpretacion_corta": "Para 2031 se estiman 5,241 personas; tendencia AUMENTO. No equivale a trabajadores."
+    },
+    {
+      "cve_alcaldia": "09017",
+      "servicio": "RESIDENCIAL",
+      "anio": 2026,
+      "texto_interpretacion_corta": "Para 2026 se estiman 715 personas; tendencia ESTABLE. Presión contra CAAS observada en 2020."
+    },
+    {
+      "cve_alcaldia": "09017",
+      "servicio": "RESIDENCIAL",
+      "anio": 2027,
+      "texto_interpretacion_corta": "Para 2027 se estiman 739 personas; tendencia AUMENTO. Presión contra CAAS observada en 2020."
+    },
+    {
+      "cve_alcaldia": "09017",
+      "servicio": "RESIDENCIAL",
+      "anio": 2029,
+      "texto_interpretacion_corta": "Para 2029 se estiman 785 personas; tendencia AUMENTO. Presión contra CAAS observada en 2020."
+    },
+    {
+      "cve_alcaldia": "09017",
+      "servicio": "RESIDENCIAL",
+      "anio": 2031,
+      "texto_interpretacion_corta": "Para 2031 se estiman 833 personas; tendencia AUMENTO. Presión contra CAAS observada en 2020."
+    }
+  ]
+}

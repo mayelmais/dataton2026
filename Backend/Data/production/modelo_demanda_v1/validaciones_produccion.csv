@@ -1,0 +1,21 @@
+validacion,valor,esperado,estado,detalle
+version,1.0.0,1.0.0,PASS,Primera versión congelada de producción.
+alcaldia_servicio_anio_registros,192,192,PASS,16 alcaldías × 3 servicios × 4 años.
+alcaldia_anio_resumen_registros,64,64,PASS,"16 alcaldías × 4 años, sin total de servicios."
+ageb_anio_registros,9732,9732,PASS,"2,433 AGEB × 4 años."
+ageb_ui_join,0,0,PASS,Todas las AGEB reciben bandera/tooltip J.1.1.
+ageb_indeterminadas,17,17,PASS,17 AGEB preservadas como indeterminadas en cada año.
+ageb_indeterminadas_null,0,0,PASS,No se convierte null en cero.
+denue_2026_registros,251,251,PASS,Corte DENUE más reciente disponible y filtrado en el proyecto.
+denue_coordenadas,0,0,PASS,Puntos DENUE con latitud/longitud.
+geometry_ageb_completa,2430,2433,NO_DISPONIBLE,No se genera GeoJSON de producción: la geometría local no cubre todas las claves J.1.
+totales_alcaldia_iguales_i1,0.0,<= 1e-09,PASS,Capa municipal de producción reproduce I.1.
+conservacion_ageb_a_alcaldia,0.0,<= 1e-09,PASS,AGEB publicado reproduce total central de cada alcaldía/servicio/año.
+hash_intacto::indicadores_finales_servicio_alcaldia.csv,8641ae4b5c719c386de642ace94ab193845b9949aed3db978635ff7ca264ae85,8641ae4b5c719c386de642ace94ab193845b9949aed3db978635ff7ca264ae85,PASS,Insumo congelado sin modificación.
+hash_intacto::textos_interpretacion_ui.csv,196b1765e087df20e8039dacafacfd65e26fa4ad4a970d72536f313bc2343ca9,196b1765e087df20e8039dacafacfd65e26fa4ad4a970d72536f313bc2343ca9,PASS,Insumo congelado sin modificación.
+hash_intacto::territorializacion_ageb_anio_wide.csv,3ba995bc1a334415e4c6a3e3391fd4441cfe07483b6f4912258cea98b38058e9,3ba995bc1a334415e4c6a3e3391fd4441cfe07483b6f4912258cea98b38058e9,PASS,Insumo congelado sin modificación.
+hash_intacto::campos_ui_cobertura_ageb.csv,734089bb71f27546b74a92b8813eb36236f9a531b615555ff769453be86f789d,734089bb71f27546b74a92b8813eb36236f9a531b615555ff769453be86f789d,PASS,Insumo congelado sin modificación.
+hash_intacto::cobertura_espacial_alcaldia.csv,7d9d08e814d5960af3b3c749befd2d0089799d69b5dd9734b5ce4c754d862dbc,7d9d08e814d5960af3b3c749befd2d0089799d69b5dd9734b5ce4c754d862dbc,PASS,Insumo congelado sin modificación.
+hash_intacto::denue_cdmx_adultos_mayores_2026_limpio.csv,c5d08f15f42bbc8aa5b3b5747c9feb7540b2641e7956462de3ddc6cc76f0b6cf,c5d08f15f42bbc8aa5b3b5747c9feb7540b2641e7956462de3ddc6cc76f0b6cf,PASS,Insumo congelado sin modificación.
+hash_intacto::denue_cdmx_adultos_mayores_2026.csv,d4101f12463d554401be1e22315cc24b3a3a9ca5f46419af782fd967d33692a9,d4101f12463d554401be1e22315cc24b3a3a9ca5f46419af782fd967d33692a9,PASS,Insumo congelado sin modificación.
+hash_intacto::cdmx_ageb.json,20c762ef53c96c50b809d90dc00b4e1f2d96523ac881c36fe1877a55fe3c4cee,20c762ef53c96c50b809d90dc00b4e1f2d96523ac881c36fe1877a55fe3c4cee,PASS,Insumo congelado sin modificación.

@@ -1,0 +1,2059 @@
+{
+  "version": "1.0.0",
+  "nivel_geografico": "alcaldía",
+  "clave": [
+    "cve_alcaldia",
+    "anio"
+  ],
+  "records": [
+    {
+      "cve_alcaldia": "09002",
+      "alcaldia": "Azcapotzalco",
+      "anio": 2026,
+      "residencial": {
+        "necesidad_central": 825.8719332985995,
+        "necesidad_low": 440.0795855501155,
+        "necesidad_high": 1496.6934044633815,
+        "estado_tendencia": "ESTABLE",
+        "intensidad_territorial": "INTENSIDAD_ALTA",
+        "percentil_intensidad": 0.8125,
+        "calidad_evidencia": "MODERADA"
+      },
+      "personal_enfermeria": {
+        "necesidad_central": 5170.97565110416,
+        "necesidad_low": 4202.679192063061,
+        "necesidad_high": 6102.607182278699,
+        "estado_tendencia": "ESTABLE",
+        "intensidad_territorial": "INTENSIDAD_ALTA",
+        "percentil_intensidad": 0.8125,
+        "calidad_evidencia": "ALTA_RELATIVA"
+      },
+      "dia_comunitario": {
+        "necesidad_central": 1840.182335233756,
+        "necesidad_low": 1212.097175636649,
+        "necesidad_high": 2696.9309425592364,
+        "estado_tendencia": "ESTABLE",
+        "intensidad_territorial": "INTENSIDAD_ALTA",
+        "percentil_intensidad": 0.875,
+        "calidad_evidencia": "MODERADA"
+      }
+    },
+    {
+      "cve_alcaldia": "09002",
+      "alcaldia": "Azcapotzalco",
+      "anio": 2027,
+      "residencial": {
+        "necesidad_central": 861.6757621638324,
+        "necesidad_low": 459.2370417334768,
+        "necesidad_high": 1561.2592683132375,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_ALTA",
+        "percentil_intensidad": 0.8125,
+        "calidad_evidencia": "MODERADA"
+      },
+      "personal_enfermeria": {
+        "necesidad_central": 5392.104442578073,
+        "necesidad_low": 4383.004457734098,
+        "necesidad_high": 6362.772444457683,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_ALTA",
+        "percentil_intensidad": 0.8125,
+        "calidad_evidencia": "ALTA_RELATIVA"
+      },
+      "dia_comunitario": {
+        "necesidad_central": 1919.4406273250863,
+        "necesidad_low": 1264.5586753736268,
+        "necesidad_high": 2812.481141584687,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_ALTA",
+        "percentil_intensidad": 0.8125,
+        "calidad_evidencia": "MODERADA"
+      }
+    },
+    {
+      "cve_alcaldia": "09002",
+      "alcaldia": "Azcapotzalco",
+      "anio": 2029,
+      "residencial": {
+        "necesidad_central": 935.6231564171326,
+        "necesidad_low": 498.8322520096575,
+        "necesidad_high": 1694.4950540706602,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_ALTA",
+        "percentil_intensidad": 0.8125,
+        "calidad_evidencia": "MODERADA"
+      },
+      "personal_enfermeria": {
+        "necesidad_central": 5847.714851018169,
+        "necesidad_low": 4754.764532231527,
+        "necesidad_high": 6898.519653382686,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_ALTA",
+        "percentil_intensidad": 0.8125,
+        "calidad_evidencia": "ALTA_RELATIVA"
+      },
+      "dia_comunitario": {
+        "necesidad_central": 2082.9498038987067,
+        "necesidad_low": 1372.8788978795235,
+        "necesidad_high": 3050.639398579004,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_ALTA",
+        "percentil_intensidad": 0.8125,
+        "calidad_evidencia": "MODERADA"
+      }
+    },
+    {
+      "cve_alcaldia": "09002",
+      "alcaldia": "Azcapotzalco",
+      "anio": 2031,
+      "residencial": {
+        "necesidad_central": 1012.42467976001,
+        "necesidad_low": 539.9899665017248,
+        "necesidad_high": 1832.734205425124,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_ALTA",
+        "percentil_intensidad": 0.8125,
+        "calidad_evidencia": "MODERADA"
+      },
+      "personal_enfermeria": {
+        "necesidad_central": 6319.585401860433,
+        "necesidad_low": 5140.0591940303975,
+        "necesidad_high": 7453.032040922704,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_ALTA",
+        "percentil_intensidad": 0.8125,
+        "calidad_evidencia": "ALTA_RELATIVA"
+      },
+      "dia_comunitario": {
+        "necesidad_central": 2252.544378643921,
+        "necesidad_low": 1485.3424236836222,
+        "necesidad_high": 3297.394468928548,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_ALTA",
+        "percentil_intensidad": 0.8125,
+        "calidad_evidencia": "MODERADA"
+      }
+    },
+    {
+      "cve_alcaldia": "09003",
+      "alcaldia": "Coyoacán",
+      "anio": 2026,
+      "residencial": {
+        "necesidad_central": 1034.054156099556,
+        "necesidad_low": 545.8920630285661,
+        "necesidad_high": 1894.7665821721685,
+        "estado_tendencia": "ESTABLE",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.0625,
+        "calidad_evidencia": "MODERADA"
+      },
+      "personal_enfermeria": {
+        "necesidad_central": 6672.505663950566,
+        "necesidad_low": 5383.77115192883,
+        "necesidad_high": 7926.871118084563,
+        "estado_tendencia": "ESTABLE",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.0625,
+        "calidad_evidencia": "ALTA_RELATIVA"
+      },
+      "dia_comunitario": {
+        "necesidad_central": 2337.75913177165,
+        "necesidad_low": 1523.243699829034,
+        "necesidad_high": 3465.7507180819725,
+        "estado_tendencia": "ESTABLE",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.0625,
+        "calidad_evidencia": "MODERADA"
+      }
+    },
+    {
+      "cve_alcaldia": "09003",
+      "alcaldia": "Coyoacán",
+      "anio": 2027,
+      "residencial": {
+        "necesidad_central": 1074.572215596692,
+        "necesidad_low": 567.4220937322518,
+        "necesidad_high": 1968.4422114092768,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.0625,
+        "calidad_evidencia": "MODERADA"
+      },
+      "personal_enfermeria": {
+        "necesidad_central": 6928.54587490219,
+        "necesidad_low": 5591.4009020355625,
+        "necesidad_high": 8229.659720178852,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.0625,
+        "calidad_evidencia": "ALTA_RELATIVA"
+      },
+      "dia_comunitario": {
+        "necesidad_central": 2428.439757489564,
+        "necesidad_low": 1582.7767795144184,
+        "necesidad_high": 3599.1193698817337,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.0625,
+        "calidad_evidencia": "MODERADA"
+      }
+    },
+    {
+      "cve_alcaldia": "09003",
+      "alcaldia": "Coyoacán",
+      "anio": 2029,
+      "residencial": {
+        "necesidad_central": 1157.1195864849935,
+        "necesidad_low": 611.3330623309034,
+        "necesidad_high": 2118.347044765989,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.0625,
+        "calidad_evidencia": "MODERADA"
+      },
+      "personal_enfermeria": {
+        "necesidad_central": 7448.324545318445,
+        "necesidad_low": 6013.266861269449,
+        "necesidad_high": 8843.857099306506,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.0625,
+        "calidad_evidencia": "ALTA_RELATIVA"
+      },
+      "dia_comunitario": {
+        "necesidad_central": 2612.8680656740253,
+        "necesidad_low": 1704.011003886959,
+        "necesidad_high": 3869.9991281441,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.0625,
+        "calidad_evidencia": "MODERADA"
+      }
+    },
+    {
+      "cve_alcaldia": "09003",
+      "alcaldia": "Coyoacán",
+      "anio": 2031,
+      "residencial": {
+        "necesidad_central": 1241.6393098527826,
+        "necesidad_low": 656.3542478181785,
+        "necesidad_high": 2271.5858454222885,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.0625,
+        "calidad_evidencia": "MODERADA"
+      },
+      "personal_enfermeria": {
+        "necesidad_central": 7978.162357029274,
+        "necesidad_low": 6443.762402346532,
+        "necesidad_high": 9469.322191931897,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.0625,
+        "calidad_evidencia": "ALTA_RELATIVA"
+      },
+      "dia_comunitario": {
+        "necesidad_central": 2801.30127945044,
+        "necesidad_low": 1828.0751367814423,
+        "necesidad_high": 4146.290674416008,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.0625,
+        "calidad_evidencia": "MODERADA"
+      }
+    },
+    {
+      "cve_alcaldia": "09004",
+      "alcaldia": "Cuajimalpa de Morelos",
+      "anio": 2026,
+      "residencial": {
+        "necesidad_central": 229.8441775043133,
+        "necesidad_low": 121.81467622106142,
+        "necesidad_high": 419.2235200301898,
+        "estado_tendencia": "ESTABLE",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.3125,
+        "calidad_evidencia": "MODERADA"
+      },
+      "personal_enfermeria": {
+        "necesidad_central": 1464.6959600388936,
+        "necesidad_low": 1185.349456637974,
+        "necesidad_high": 1735.32916299424,
+        "estado_tendencia": "ESTABLE",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.3125,
+        "calidad_evidencia": "ALTA_RELATIVA"
+      },
+      "dia_comunitario": {
+        "necesidad_central": 516.4872101565219,
+        "necesidad_low": 338.05687314133866,
+        "necesidad_high": 762.0663264784662,
+        "estado_tendencia": "ESTABLE",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.3125,
+        "calidad_evidencia": "MODERADA"
+      }
+    },
+    {
+      "cve_alcaldia": "09004",
+      "alcaldia": "Cuajimalpa de Morelos",
+      "anio": 2027,
+      "residencial": {
+        "necesidad_central": 239.70735649184283,
+        "necesidad_low": 127.06345501792214,
+        "necesidad_high": 437.1264919629522,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.3125,
+        "calidad_evidencia": "MODERADA"
+      },
+      "personal_enfermeria": {
+        "necesidad_central": 1526.7215677715053,
+        "necesidad_low": 1235.7068704463873,
+        "necesidad_high": 1808.6008119524504,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.3125,
+        "calidad_evidencia": "ALTA_RELATIVA"
+      },
+      "dia_comunitario": {
+        "necesidad_central": 538.5099917889238,
+        "necesidad_low": 352.5402839438688,
+        "necesidad_high": 794.3963857668091,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.3125,
+        "calidad_evidencia": "MODERADA"
+      }
+    },
+    {
+      "cve_alcaldia": "09004",
+      "alcaldia": "Cuajimalpa de Morelos",
+      "anio": 2029,
+      "residencial": {
+        "necesidad_central": 259.94506656226594,
+        "necesidad_low": 137.84026893437567,
+        "necesidad_high": 473.8316329344715,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.3125,
+        "calidad_evidencia": "MODERADA"
+      },
+      "personal_enfermeria": {
+        "necesidad_central": 1653.7124944931998,
+        "necesidad_low": 1338.8628733258709,
+        "necesidad_high": 1958.544392780694,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.3125,
+        "calidad_evidencia": "ALTA_RELATIVA"
+      },
+      "dia_comunitario": {
+        "necesidad_central": 583.6503405611654,
+        "necesidad_low": 382.2501793225271,
+        "necesidad_high": 860.6086390991223,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.3125,
+        "calidad_evidencia": "MODERADA"
+      }
+    },
+    {
+      "cve_alcaldia": "09004",
+      "alcaldia": "Cuajimalpa de Morelos",
+      "anio": 2031,
+      "residencial": {
+        "necesidad_central": 280.6877742457536,
+        "necesidad_low": 148.8916474667904,
+        "necesidad_high": 511.4297564598537,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.3125,
+        "calidad_evidencia": "MODERADA"
+      },
+      "personal_enfermeria": {
+        "necesidad_central": 1783.653840973579,
+        "necesidad_low": 1444.458743134892,
+        "necesidad_high": 2111.914205739645,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.3125,
+        "calidad_evidencia": "ALTA_RELATIVA"
+      },
+      "dia_comunitario": {
+        "necesidad_central": 629.8799110603462,
+        "necesidad_low": 412.6952516519625,
+        "necesidad_high": 928.3749648554862,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.3125,
+        "calidad_evidencia": "MODERADA"
+      }
+    },
+    {
+      "cve_alcaldia": "09005",
+      "alcaldia": "Gustavo A. Madero",
+      "anio": 2026,
+      "residencial": {
+        "necesidad_central": 2244.370374764352,
+        "necesidad_low": 1200.8246122971295,
+        "necesidad_high": 4047.5862221525126,
+        "estado_tendencia": "ESTABLE",
+        "intensidad_territorial": "INTENSIDAD_ALTA",
+        "percentil_intensidad": 0.9375,
+        "calidad_evidencia": "MODERADA"
+      },
+      "personal_enfermeria": {
+        "necesidad_central": 13863.997096112504,
+        "necesidad_low": 11305.258452153535,
+        "necesidad_high": 16312.112784977637,
+        "estado_tendencia": "ESTABLE",
+        "intensidad_territorial": "INTENSIDAD_ALTA",
+        "percentil_intensidad": 0.9375,
+        "calidad_evidencia": "ALTA_RELATIVA"
+      },
+      "dia_comunitario": {
+        "necesidad_central": 4968.7467405135385,
+        "necesidad_low": 3288.630477823156,
+        "necesidad_high": 7244.408290230141,
+        "estado_tendencia": "ESTABLE",
+        "intensidad_territorial": "INTENSIDAD_ALTA",
+        "percentil_intensidad": 0.9375,
+        "calidad_evidencia": "MODERADA"
+      }
+    },
+    {
+      "cve_alcaldia": "09005",
+      "alcaldia": "Gustavo A. Madero",
+      "anio": 2027,
+      "residencial": {
+        "necesidad_central": 2322.7358429342125,
+        "necesidad_low": 1242.9507812943016,
+        "necesidad_high": 4188.111155336217,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_ALTA",
+        "percentil_intensidad": 0.9375,
+        "calidad_evidencia": "MODERADA"
+      },
+      "personal_enfermeria": {
+        "necesidad_central": 14340.435554973144,
+        "necesidad_low": 11695.301466006336,
+        "necesidad_high": 16870.638845339116,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_ALTA",
+        "percentil_intensidad": 0.9375,
+        "calidad_evidencia": "ALTA_RELATIVA"
+      },
+      "dia_comunitario": {
+        "necesidad_central": 5140.936791527705,
+        "necesidad_low": 3403.241453585196,
+        "necesidad_high": 7493.923121708737,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_ALTA",
+        "percentil_intensidad": 0.9375,
+        "calidad_evidencia": "MODERADA"
+      }
+    },
+    {
+      "cve_alcaldia": "09005",
+      "alcaldia": "Gustavo A. Madero",
+      "anio": 2029,
+      "residencial": {
+        "necesidad_central": 2481.426132633784,
+        "necesidad_low": 1328.316488650462,
+        "necesidad_high": 4472.430504659919,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_ALTA",
+        "percentil_intensidad": 0.9375,
+        "calidad_evidencia": "MODERADA"
+      },
+      "personal_enfermeria": {
+        "necesidad_central": 15302.900402166137,
+        "necesidad_low": 12483.711389963477,
+        "necesidad_high": 17998.299808311072,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_ALTA",
+        "percentil_intensidad": 0.9375,
+        "calidad_evidencia": "ALTA_RELATIVA"
+      },
+      "dia_comunitario": {
+        "necesidad_central": 5489.226481412866,
+        "necesidad_low": 3635.263200640504,
+        "necesidad_high": 7998.146968829968,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_ALTA",
+        "percentil_intensidad": 0.9375,
+        "calidad_evidencia": "MODERADA"
+      }
+    },
+    {
+      "cve_alcaldia": "09005",
+      "alcaldia": "Gustavo A. Madero",
+      "anio": 2031,
+      "residencial": {
+        "necesidad_central": 2642.962507397948,
+        "necesidad_low": 1415.2860164794602,
+        "necesidad_high": 4761.553473517623,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_ALTA",
+        "percentil_intensidad": 0.9375,
+        "calidad_evidencia": "MODERADA"
+      },
+      "personal_enfermeria": {
+        "necesidad_central": 16279.811318688562,
+        "necesidad_low": 13284.531210505122,
+        "necesidad_high": 19142.120101125176,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_ALTA",
+        "percentil_intensidad": 0.9375,
+        "calidad_evidencia": "ALTA_RELATIVA"
+      },
+      "dia_comunitario": {
+        "necesidad_central": 5843.283436257199,
+        "necesidad_low": 3871.36651956697,
+        "necesidad_high": 8510.148892108451,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_ALTA",
+        "percentil_intensidad": 0.9375,
+        "calidad_evidencia": "MODERADA"
+      }
+    },
+    {
+      "cve_alcaldia": "09006",
+      "alcaldia": "Iztacalco",
+      "anio": 2026,
+      "residencial": {
+        "necesidad_central": 698.4949065368153,
+        "necesidad_low": 372.0549641059856,
+        "necesidad_high": 1266.4609818322726,
+        "estado_tendencia": "ESTABLE",
+        "intensidad_territorial": "INTENSIDAD_ALTA",
+        "percentil_intensidad": 0.75,
+        "calidad_evidencia": "MODERADA"
+      },
+      "personal_enfermeria": {
+        "necesidad_central": 4379.226572699653,
+        "necesidad_low": 3558.0423392797056,
+        "necesidad_high": 5169.73803395461,
+        "estado_tendencia": "ESTABLE",
+        "intensidad_territorial": "INTENSIDAD_ALTA",
+        "percentil_intensidad": 0.875,
+        "calidad_evidencia": "ALTA_RELATIVA"
+      },
+      "dia_comunitario": {
+        "necesidad_central": 1557.3499866123502,
+        "necesidad_low": 1025.3151633758328,
+        "necesidad_high": 2283.574816702283,
+        "estado_tendencia": "ESTABLE",
+        "intensidad_territorial": "INTENSIDAD_ALTA",
+        "percentil_intensidad": 0.8125,
+        "calidad_evidencia": "MODERADA"
+      }
+    },
+    {
+      "cve_alcaldia": "09006",
+      "alcaldia": "Iztacalco",
+      "anio": 2027,
+      "residencial": {
+        "necesidad_central": 724.9101783434476,
+        "necesidad_low": 386.210369354197,
+        "necesidad_high": 1314.0091144920157,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_ALTA",
+        "percentil_intensidad": 0.875,
+        "calidad_evidencia": "MODERADA"
+      },
+      "personal_enfermeria": {
+        "necesidad_central": 4541.540579056804,
+        "necesidad_low": 3690.57236107848,
+        "necesidad_high": 5360.483981245855,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_ALTA",
+        "percentil_intensidad": 0.875,
+        "calidad_evidencia": "ALTA_RELATIVA"
+      },
+      "dia_comunitario": {
+        "necesidad_central": 1615.6837342358697,
+        "necesidad_low": 1063.996603140674,
+        "necesidad_high": 2368.4522953678907,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_ALTA",
+        "percentil_intensidad": 0.875,
+        "calidad_evidencia": "MODERADA"
+      }
+    },
+    {
+      "cve_alcaldia": "09006",
+      "alcaldia": "Iztacalco",
+      "anio": 2029,
+      "residencial": {
+        "necesidad_central": 779.1391925624159,
+        "necesidad_low": 415.29692052449934,
+        "necesidad_high": 1411.5157536206843,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_ALTA",
+        "percentil_intensidad": 0.875,
+        "calidad_evidencia": "MODERADA"
+      },
+      "personal_enfermeria": {
+        "necesidad_central": 4873.743497523407,
+        "necesidad_low": 3962.0230658164633,
+        "necesidad_high": 5750.604123398147,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_ALTA",
+        "percentil_intensidad": 0.875,
+        "calidad_evidencia": "ALTA_RELATIVA"
+      },
+      "dia_comunitario": {
+        "necesidad_central": 1735.2661930400966,
+        "necesidad_low": 1143.378520975377,
+        "necesidad_high": 2542.2432805869967,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_ALTA",
+        "percentil_intensidad": 0.875,
+        "calidad_evidencia": "MODERADA"
+      }
+    },
+    {
+      "cve_alcaldia": "09006",
+      "alcaldia": "Iztacalco",
+      "anio": 2031,
+      "residencial": {
+        "necesidad_central": 835.1608110680351,
+        "necesidad_low": 445.3774394336848,
+        "necesidad_high": 1512.1137168849218,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_ALTA",
+        "percentil_intensidad": 0.875,
+        "calidad_evidencia": "MODERADA"
+      },
+      "personal_enfermeria": {
+        "necesidad_central": 5215.671697731095,
+        "necesidad_low": 4241.6750642345,
+        "necesidad_high": 6151.806644464999,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_ALTA",
+        "percentil_intensidad": 0.875,
+        "calidad_evidencia": "ALTA_RELATIVA"
+      },
+      "dia_comunitario": {
+        "necesidad_central": 1858.587787925879,
+        "necesidad_low": 1225.348946079607,
+        "necesidad_high": 2721.214751226322,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_ALTA",
+        "percentil_intensidad": 0.875,
+        "calidad_evidencia": "MODERADA"
+      }
+    },
+    {
+      "cve_alcaldia": "09007",
+      "alcaldia": "Iztapalapa",
+      "anio": 2026,
+      "residencial": {
+        "necesidad_central": 2561.766527136912,
+        "necesidad_low": 1364.7581318311486,
+        "necesidad_high": 4643.889490694777,
+        "estado_tendencia": "ESTABLE",
+        "intensidad_territorial": "INTENSIDAD_MEDIA",
+        "percentil_intensidad": 0.6875,
+        "calidad_evidencia": "MODERADA"
+      },
+      "personal_enfermeria": {
+        "necesidad_central": 16052.257576651702,
+        "necesidad_low": 13043.908153045462,
+        "necesidad_high": 18947.60124103643,
+        "estado_tendencia": "ESTABLE",
+        "intensidad_territorial": "INTENSIDAD_MEDIA",
+        "percentil_intensidad": 0.6875,
+        "calidad_evidencia": "ALTA_RELATIVA"
+      },
+      "dia_comunitario": {
+        "necesidad_central": 5710.167114195688,
+        "necesidad_low": 3760.148214418845,
+        "necesidad_high": 8371.18280152107,
+        "estado_tendencia": "ESTABLE",
+        "intensidad_territorial": "INTENSIDAD_MEDIA",
+        "percentil_intensidad": 0.6875,
+        "calidad_evidencia": "MODERADA"
+      }
+    },
+    {
+      "cve_alcaldia": "09007",
+      "alcaldia": "Iztapalapa",
+      "anio": 2027,
+      "residencial": {
+        "necesidad_central": 2655.8866929010496,
+        "necesidad_low": 1415.049282403251,
+        "necesidad_high": 4813.900610058392,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_MEDIA",
+        "percentil_intensidad": 0.6875,
+        "calidad_evidencia": "MODERADA"
+      },
+      "personal_enfermeria": {
+        "necesidad_central": 16636.241835308905,
+        "necesidad_low": 13519.593389379865,
+        "necesidad_high": 19635.39585598025,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_MEDIA",
+        "percentil_intensidad": 0.6875,
+        "calidad_evidencia": "ALTA_RELATIVA"
+      },
+      "dia_comunitario": {
+        "necesidad_central": 5918.976548688534,
+        "necesidad_low": 3898.133680934178,
+        "necesidad_high": 8676.145317872322,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_MEDIA",
+        "percentil_intensidad": 0.6875,
+        "calidad_evidencia": "MODERADA"
+      }
+    },
+    {
+      "cve_alcaldia": "09007",
+      "alcaldia": "Iztapalapa",
+      "anio": 2029,
+      "residencial": {
+        "necesidad_central": 2845.7784926373542,
+        "necesidad_low": 1516.574027195335,
+        "necesidad_high": 5156.662235312382,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_MEDIA",
+        "percentil_intensidad": 0.625,
+        "calidad_evidencia": "MODERADA"
+      },
+      "personal_enfermeria": {
+        "necesidad_central": 17812.136010514732,
+        "necesidad_low": 14477.884123254786,
+        "necesidad_high": 21019.702154426992,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_MEDIA",
+        "percentil_intensidad": 0.625,
+        "calidad_evidencia": "ALTA_RELATIVA"
+      },
+      "dia_comunitario": {
+        "necesidad_central": 6339.864172148085,
+        "necesidad_low": 4176.460054195592,
+        "necesidad_high": 9290.378398971305,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_MEDIA",
+        "percentil_intensidad": 0.625,
+        "calidad_evidencia": "MODERADA"
+      }
+    },
+    {
+      "cve_alcaldia": "09007",
+      "alcaldia": "Iztapalapa",
+      "anio": 2031,
+      "residencial": {
+        "necesidad_central": 3037.446032281476,
+        "necesidad_low": 1619.118592545584,
+        "necesidad_high": 5502.343158205731,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_MEDIA",
+        "percentil_intensidad": 0.625,
+        "calidad_evidencia": "MODERADA"
+      },
+      "personal_enfermeria": {
+        "necesidad_central": 18996.302447195303,
+        "necesidad_low": 15443.46236889017,
+        "necesidad_high": 22413.020823092444,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_MEDIA",
+        "percentil_intensidad": 0.625,
+        "calidad_evidencia": "ALTA_RELATIVA"
+      },
+      "dia_comunitario": {
+        "necesidad_central": 6764.224002247775,
+        "necesidad_low": 4457.312041719491,
+        "necesidad_high": 9909.131467430085,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_MEDIA",
+        "percentil_intensidad": 0.625,
+        "calidad_evidencia": "MODERADA"
+      }
+    },
+    {
+      "cve_alcaldia": "09008",
+      "alcaldia": "La Magdalena Contreras",
+      "anio": 2026,
+      "residencial": {
+        "necesidad_central": 366.7229676837536,
+        "necesidad_low": 195.19139267441489,
+        "necesidad_high": 665.502432784445,
+        "estado_tendencia": "ESTABLE",
+        "intensidad_territorial": "INTENSIDAD_MEDIA",
+        "percentil_intensidad": 0.625,
+        "calidad_evidencia": "MODERADA"
+      },
+      "personal_enfermeria": {
+        "necesidad_central": 2304.763547211695,
+        "necesidad_low": 1871.4723748593049,
+        "necesidad_high": 2722.2764376491536,
+        "estado_tendencia": "ESTABLE",
+        "intensidad_territorial": "INTENSIDAD_MEDIA",
+        "percentil_intensidad": 0.625,
+        "calidad_evidencia": "ALTA_RELATIVA"
+      },
+      "dia_comunitario": {
+        "necesidad_central": 818.5890703872226,
+        "necesidad_low": 538.4679093288737,
+        "necesidad_high": 1201.430185051693,
+        "estado_tendencia": "ESTABLE",
+        "intensidad_territorial": "INTENSIDAD_MEDIA",
+        "percentil_intensidad": 0.625,
+        "calidad_evidencia": "MODERADA"
+      }
+    },
+    {
+      "cve_alcaldia": "09008",
+      "alcaldia": "La Magdalena Contreras",
+      "anio": 2027,
+      "residencial": {
+        "necesidad_central": 381.1094443949506,
+        "necesidad_low": 202.8882155705357,
+        "necesidad_high": 691.4495888630781,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_MEDIA",
+        "percentil_intensidad": 0.625,
+        "calidad_evidencia": "MODERADA"
+      },
+      "personal_enfermeria": {
+        "necesidad_central": 2393.651352611255,
+        "necesidad_low": 1943.9511931720235,
+        "necesidad_high": 2826.8652523058463,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_MEDIA",
+        "percentil_intensidad": 0.625,
+        "calidad_evidencia": "ALTA_RELATIVA"
+      },
+      "dia_comunitario": {
+        "necesidad_central": 850.4421432673242,
+        "necesidad_low": 559.5486658513734,
+        "necesidad_high": 1247.8756699954006,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_MEDIA",
+        "percentil_intensidad": 0.625,
+        "calidad_evidencia": "MODERADA"
+      }
+    },
+    {
+      "cve_alcaldia": "09008",
+      "alcaldia": "La Magdalena Contreras",
+      "anio": 2029,
+      "residencial": {
+        "necesidad_central": 410.520938434104,
+        "necesidad_low": 218.63667824148496,
+        "necesidad_high": 744.4419816219433,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_MEDIA",
+        "percentil_intensidad": 0.6875,
+        "calidad_evidencia": "MODERADA"
+      },
+      "personal_enfermeria": {
+        "necesidad_central": 2574.861902162933,
+        "necesidad_low": 2091.812202424862,
+        "necesidad_high": 3039.948232312962,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_MEDIA",
+        "percentil_intensidad": 0.6875,
+        "calidad_evidencia": "ALTA_RELATIVA"
+      },
+      "dia_comunitario": {
+        "necesidad_central": 915.4752152942388,
+        "necesidad_low": 602.6313977471611,
+        "necesidad_high": 1342.5988124502633,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_MEDIA",
+        "percentil_intensidad": 0.6875,
+        "calidad_evidencia": "MODERADA"
+      }
+    },
+    {
+      "cve_alcaldia": "09008",
+      "alcaldia": "La Magdalena Contreras",
+      "anio": 2031,
+      "residencial": {
+        "necesidad_central": 440.833528098742,
+        "necesidad_low": 234.8841176073724,
+        "necesidad_high": 798.9910032735967,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_MEDIA",
+        "percentil_intensidad": 0.6875,
+        "calidad_evidencia": "MODERADA"
+      },
+      "personal_enfermeria": {
+        "necesidad_central": 2760.9868205069392,
+        "necesidad_low": 2243.8115947267056,
+        "necesidad_high": 3258.639173669983,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_MEDIA",
+        "percentil_intensidad": 0.6875,
+        "calidad_evidencia": "ALTA_RELATIVA"
+      },
+      "dia_comunitario": {
+        "necesidad_central": 982.392232242145,
+        "necesidad_low": 647.0160331528343,
+        "necesidad_high": 1439.9376079001397,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_MEDIA",
+        "percentil_intensidad": 0.6875,
+        "calidad_evidencia": "MODERADA"
+      }
+    },
+    {
+      "cve_alcaldia": "09009",
+      "alcaldia": "Milpa Alta",
+      "anio": 2026,
+      "residencial": {
+        "necesidad_central": 198.755341376256,
+        "necesidad_low": 106.80676321352492,
+        "necesidad_high": 356.555122922586,
+        "estado_tendencia": "ESTABLE",
+        "intensidad_territorial": "INTENSIDAD_ALTA",
+        "percentil_intensidad": 1.0,
+        "calidad_evidencia": "MODERADA"
+      },
+      "personal_enfermeria": {
+        "necesidad_central": 1209.7738249757592,
+        "necesidad_low": 990.112174564139,
+        "necesidad_high": 1418.59128645772,
+        "estado_tendencia": "ESTABLE",
+        "intensidad_territorial": "INTENSIDAD_ALTA",
+        "percentil_intensidad": 1.0,
+        "calidad_evidencia": "ALTA_RELATIVA"
+      },
+      "dia_comunitario": {
+        "necesidad_central": 436.95754538798,
+        "necesidad_low": 290.72310003778205,
+        "necesidad_high": 633.4645046199018,
+        "estado_tendencia": "ESTABLE",
+        "intensidad_territorial": "INTENSIDAD_ALTA",
+        "percentil_intensidad": 1.0,
+        "calidad_evidencia": "MODERADA"
+      }
+    },
+    {
+      "cve_alcaldia": "09009",
+      "alcaldia": "Milpa Alta",
+      "anio": 2027,
+      "residencial": {
+        "necesidad_central": 205.04136624388727,
+        "necesidad_low": 110.19390804775556,
+        "necesidad_high": 367.79462709781103,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_ALTA",
+        "percentil_intensidad": 1.0,
+        "calidad_evidencia": "MODERADA"
+      },
+      "personal_enfermeria": {
+        "necesidad_central": 1247.6805129057188,
+        "necesidad_low": 1021.2084056057354,
+        "necesidad_high": 1462.9447946369792,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_ALTA",
+        "percentil_intensidad": 1.0,
+        "calidad_evidencia": "ALTA_RELATIVA"
+      },
+      "dia_comunitario": {
+        "necesidad_central": 450.7167924405272,
+        "necesidad_low": 299.90774201649924,
+        "necesidad_high": 653.3396501717938,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_ALTA",
+        "percentil_intensidad": 1.0,
+        "calidad_evidencia": "MODERADA"
+      }
+    },
+    {
+      "cve_alcaldia": "09009",
+      "alcaldia": "Milpa Alta",
+      "anio": 2029,
+      "residencial": {
+        "necesidad_central": 217.8362346563732,
+        "necesidad_low": 117.09421038460042,
+        "necesidad_high": 390.6478801238764,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_ALTA",
+        "percentil_intensidad": 1.0,
+        "calidad_evidencia": "MODERADA"
+      },
+      "personal_enfermeria": {
+        "necesidad_central": 1324.6074488797633,
+        "necesidad_low": 1084.361731043458,
+        "necesidad_high": 1552.8917725988902,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_ALTA",
+        "percentil_intensidad": 1.0,
+        "calidad_evidencia": "ALTA_RELATIVA"
+      },
+      "dia_comunitario": {
+        "necesidad_central": 478.6838385822342,
+        "necesidad_low": 318.59607734331485,
+        "necesidad_high": 693.6910579140529,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_ALTA",
+        "percentil_intensidad": 1.0,
+        "calidad_evidencia": "MODERADA"
+      }
+    },
+    {
+      "cve_alcaldia": "09009",
+      "alcaldia": "Milpa Alta",
+      "anio": 2031,
+      "residencial": {
+        "necesidad_central": 231.1281728687302,
+        "necesidad_low": 124.27132542716318,
+        "necesidad_high": 414.35346683161725,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_ALTA",
+        "percentil_intensidad": 1.0,
+        "calidad_evidencia": "MODERADA"
+      },
+      "personal_enfermeria": {
+        "necesidad_central": 1404.1848370396865,
+        "necesidad_low": 1149.7607588673338,
+        "necesidad_high": 1645.844980285504,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_ALTA",
+        "percentil_intensidad": 1.0,
+        "calidad_evidencia": "ALTA_RELATIVA"
+      },
+      "dia_comunitario": {
+        "necesidad_central": 507.67983203324593,
+        "necesidad_low": 338.0008681831679,
+        "necesidad_high": 735.4581712383388,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_ALTA",
+        "percentil_intensidad": 1.0,
+        "calidad_evidencia": "MODERADA"
+      }
+    },
+    {
+      "cve_alcaldia": "09010",
+      "alcaldia": "Álvaro Obregón",
+      "anio": 2026,
+      "residencial": {
+        "necesidad_central": 1172.3776943278244,
+        "necesidad_low": 623.5976155658445,
+        "necesidad_high": 2129.2126264689105,
+        "estado_tendencia": "ESTABLE",
+        "intensidad_territorial": "INTENSIDAD_MEDIA",
+        "percentil_intensidad": 0.5,
+        "calidad_evidencia": "MODERADA"
+      },
+      "personal_enfermeria": {
+        "necesidad_central": 7383.9737174259235,
+        "necesidad_low": 5992.666217737482,
+        "necesidad_high": 8725.764059563566,
+        "estado_tendencia": "ESTABLE",
+        "intensidad_territorial": "INTENSIDAD_MEDIA",
+        "percentil_intensidad": 0.5,
+        "calidad_evidencia": "ALTA_RELATIVA"
+      },
+      "dia_comunitario": {
+        "necesidad_central": 2619.6507951472813,
+        "necesidad_low": 1721.8787799483175,
+        "necesidad_high": 3847.9856424836894,
+        "estado_tendencia": "ESTABLE",
+        "intensidad_territorial": "INTENSIDAD_MEDIA",
+        "percentil_intensidad": 0.5,
+        "calidad_evidencia": "MODERADA"
+      }
+    },
+    {
+      "cve_alcaldia": "09010",
+      "alcaldia": "Álvaro Obregón",
+      "anio": 2027,
+      "residencial": {
+        "necesidad_central": 1218.0677085253783,
+        "necesidad_low": 648.0010670622199,
+        "necesidad_high": 2211.7842365276874,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_MEDIA",
+        "percentil_intensidad": 0.5,
+        "calidad_evidencia": "MODERADA"
+      },
+      "personal_enfermeria": {
+        "necesidad_central": 7667.85395314717,
+        "necesidad_low": 6223.823466609162,
+        "necesidad_high": 9060.21094692117,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_MEDIA",
+        "percentil_intensidad": 0.5,
+        "calidad_evidencia": "ALTA_RELATIVA"
+      },
+      "dia_comunitario": {
+        "necesidad_central": 2721.0821601126127,
+        "necesidad_low": 1788.8739247025476,
+        "necesidad_high": 3996.202438458176,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_MEDIA",
+        "percentil_intensidad": 0.5,
+        "calidad_evidencia": "MODERADA"
+      }
+    },
+    {
+      "cve_alcaldia": "09010",
+      "alcaldia": "Álvaro Obregón",
+      "anio": 2029,
+      "residencial": {
+        "necesidad_central": 1311.5508478335744,
+        "necesidad_low": 697.967084354675,
+        "necesidad_high": 2380.582766136671,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_MEDIA",
+        "percentil_intensidad": 0.5,
+        "calidad_evidencia": "MODERADA"
+      },
+      "personal_enfermeria": {
+        "necesidad_central": 8247.295929233567,
+        "necesidad_low": 6695.926773490151,
+        "necesidad_high": 9742.49894894226,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_MEDIA",
+        "percentil_intensidad": 0.5625,
+        "calidad_evidencia": "ALTA_RELATIVA"
+      },
+      "dia_comunitario": {
+        "necesidad_central": 2928.3779417139376,
+        "necesidad_low": 1925.9087805111508,
+        "necesidad_high": 4298.835915373514,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_MEDIA",
+        "percentil_intensidad": 0.5625,
+        "calidad_evidencia": "MODERADA"
+      }
+    },
+    {
+      "cve_alcaldia": "09010",
+      "alcaldia": "Álvaro Obregón",
+      "anio": 2031,
+      "residencial": {
+        "necesidad_central": 1407.808703614673,
+        "necesidad_low": 749.4588243307567,
+        "necesidad_high": 2554.218271262293,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_MEDIA",
+        "percentil_intensidad": 0.5,
+        "calidad_evidencia": "MODERADA"
+      },
+      "personal_enfermeria": {
+        "necesidad_central": 8842.286765466619,
+        "necesidad_low": 7181.029018787202,
+        "necesidad_high": 10442.656268669916,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_MEDIA",
+        "percentil_intensidad": 0.5,
+        "calidad_evidencia": "ALTA_RELATIVA"
+      },
+      "dia_comunitario": {
+        "necesidad_central": 3141.54574024305,
+        "necesidad_low": 2066.9643296199456,
+        "necesidad_high": 4609.710697228202,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_MEDIA",
+        "percentil_intensidad": 0.5,
+        "calidad_evidencia": "MODERADA"
+      }
+    },
+    {
+      "cve_alcaldia": "09011",
+      "alcaldia": "Tláhuac",
+      "anio": 2026,
+      "residencial": {
+        "necesidad_central": 463.4408700100344,
+        "necesidad_low": 247.25141144040853,
+        "necesidad_high": 838.6595796444976,
+        "estado_tendencia": "ESTABLE",
+        "intensidad_territorial": "INTENSIDAD_ALTA",
+        "percentil_intensidad": 0.875,
+        "calidad_evidencia": "MODERADA"
+      },
+      "personal_enfermeria": {
+        "necesidad_central": 2890.137404277201,
+        "necesidad_low": 2351.2363163503824,
+        "necesidad_high": 3407.789600450531,
+        "estado_tendencia": "ESTABLE",
+        "intensidad_territorial": "INTENSIDAD_ALTA",
+        "percentil_intensidad": 0.75,
+        "calidad_evidencia": "ALTA_RELATIVA"
+      },
+      "dia_comunitario": {
+        "necesidad_central": 1030.6546771491014,
+        "necesidad_low": 679.8448822604124,
+        "necesidad_high": 1508.1919268028637,
+        "estado_tendencia": "ESTABLE",
+        "intensidad_territorial": "INTENSIDAD_ALTA",
+        "percentil_intensidad": 0.75,
+        "calidad_evidencia": "MODERADA"
+      }
+    },
+    {
+      "cve_alcaldia": "09011",
+      "alcaldia": "Tláhuac",
+      "anio": 2027,
+      "residencial": {
+        "necesidad_central": 479.210876872548,
+        "necesidad_low": 255.6837428983975,
+        "necesidad_high": 867.1210683703941,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_ALTA",
+        "percentil_intensidad": 0.75,
+        "calidad_evidencia": "MODERADA"
+      },
+      "personal_enfermeria": {
+        "necesidad_central": 2987.754662381692,
+        "necesidad_low": 2430.796690436287,
+        "necesidad_high": 3522.698236889662,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_ALTA",
+        "percentil_intensidad": 0.75,
+        "calidad_evidencia": "ALTA_RELATIVA"
+      },
+      "dia_comunitario": {
+        "necesidad_central": 1065.601868008229,
+        "necesidad_low": 702.9580795748046,
+        "necesidad_high": 1559.1854436433716,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_ALTA",
+        "percentil_intensidad": 0.75,
+        "calidad_evidencia": "MODERADA"
+      }
+    },
+    {
+      "cve_alcaldia": "09011",
+      "alcaldia": "Tláhuac",
+      "anio": 2029,
+      "residencial": {
+        "necesidad_central": 510.7584091429505,
+        "necesidad_low": 272.56160419870514,
+        "necesidad_high": 924.0203475152066,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_ALTA",
+        "percentil_intensidad": 0.75,
+        "calidad_evidencia": "MODERADA"
+      },
+      "personal_enfermeria": {
+        "necesidad_central": 3182.6807481908872,
+        "necesidad_low": 2589.737248966256,
+        "necesidad_high": 3752.0577936889854,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_ALTA",
+        "percentil_intensidad": 0.75,
+        "calidad_evidencia": "ALTA_RELATIVA"
+      },
+      "dia_comunitario": {
+        "necesidad_central": 1135.452489848302,
+        "necesidad_low": 749.185445494993,
+        "necesidad_high": 1661.0372937283155,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_ALTA",
+        "percentil_intensidad": 0.75,
+        "calidad_evidencia": "MODERADA"
+      }
+    },
+    {
+      "cve_alcaldia": "09011",
+      "alcaldia": "Tláhuac",
+      "anio": 2031,
+      "residencial": {
+        "necesidad_central": 542.3112232858551,
+        "necesidad_low": 289.45284915141553,
+        "necesidad_high": 980.8862831832748,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_ALTA",
+        "percentil_intensidad": 0.75,
+        "calidad_evidencia": "MODERADA"
+      },
+      "personal_enfermeria": {
+        "necesidad_central": 3377.231138538532,
+        "necesidad_low": 2748.453508464286,
+        "necesidad_high": 3980.866210098424,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_ALTA",
+        "percentil_intensidad": 0.75,
+        "calidad_evidencia": "ALTA_RELATIVA"
+      },
+      "dia_comunitario": {
+        "necesidad_central": 1205.245302340399,
+        "necesidad_low": 795.4089923766114,
+        "necesidad_high": 1762.7227251267916,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_ALTA",
+        "percentil_intensidad": 0.75,
+        "calidad_evidencia": "MODERADA"
+      }
+    },
+    {
+      "cve_alcaldia": "09012",
+      "alcaldia": "Tlalpan",
+      "anio": 2026,
+      "residencial": {
+        "necesidad_central": 984.1347024568996,
+        "necesidad_low": 521.4169560467965,
+        "necesidad_high": 1795.6698973256389,
+        "estado_tendencia": "ESTABLE",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.25,
+        "calidad_evidencia": "MODERADA"
+      },
+      "personal_enfermeria": {
+        "necesidad_central": 6277.751106344687,
+        "necesidad_low": 5079.233837006803,
+        "necesidad_high": 7439.326845264019,
+        "estado_tendencia": "ESTABLE",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.25,
+        "calidad_evidencia": "ALTA_RELATIVA"
+      },
+      "dia_comunitario": {
+        "necesidad_central": 2212.5389230065107,
+        "necesidad_low": 1447.6522652326064,
+        "necesidad_high": 3265.8030737315325,
+        "estado_tendencia": "ESTABLE",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.25,
+        "calidad_evidencia": "MODERADA"
+      }
+    },
+    {
+      "cve_alcaldia": "09012",
+      "alcaldia": "Tlalpan",
+      "anio": 2027,
+      "residencial": {
+        "necesidad_central": 1027.1733498641204,
+        "necesidad_low": 544.2682360563149,
+        "necesidad_high": 1874.002358331016,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.25,
+        "calidad_evidencia": "MODERADA"
+      },
+      "personal_enfermeria": {
+        "necesidad_central": 6550.419827393897,
+        "necesidad_low": 5300.210469638377,
+        "necesidad_high": 7761.962999507718,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.25,
+        "calidad_evidencia": "ALTA_RELATIVA"
+      },
+      "dia_comunitario": {
+        "necesidad_central": 2308.979936212392,
+        "necesidad_low": 1510.908667500032,
+        "necesidad_high": 3407.7832066610417,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.25,
+        "calidad_evidencia": "MODERADA"
+      }
+    },
+    {
+      "cve_alcaldia": "09012",
+      "alcaldia": "Tlalpan",
+      "anio": 2029,
+      "residencial": {
+        "necesidad_central": 1115.2455514110716,
+        "necesidad_low": 591.0506796570917,
+        "necesidad_high": 2034.2140896669569,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.25,
+        "calidad_evidencia": "MODERADA"
+      },
+      "personal_enfermeria": {
+        "necesidad_central": 7107.595604103359,
+        "necesidad_low": 5751.914587674544,
+        "necesidad_high": 8421.0345614502,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.25,
+        "calidad_evidencia": "ALTA_RELATIVA"
+      },
+      "dia_comunitario": {
+        "necesidad_central": 2506.195931236286,
+        "necesidad_low": 1640.330848923334,
+        "necesidad_high": 3697.9648879463934,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.25,
+        "calidad_evidencia": "MODERADA"
+      }
+    },
+    {
+      "cve_alcaldia": "09012",
+      "alcaldia": "Tlalpan",
+      "anio": 2031,
+      "residencial": {
+        "necesidad_central": 1205.6747382200383,
+        "necesidad_low": 639.1096804458733,
+        "necesidad_high": 2198.613648233369,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.25,
+        "calidad_evidencia": "MODERADA"
+      },
+      "personal_enfermeria": {
+        "necesidad_central": 7678.732356832559,
+        "necesidad_low": 6215.123355520162,
+        "necesidad_high": 9096.372374570545,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.25,
+        "calidad_evidencia": "ALTA_RELATIVA"
+      },
+      "dia_comunitario": {
+        "necesidad_central": 2708.52808524072,
+        "necesidad_low": 1773.1897265085954,
+        "necesidad_high": 3995.4854832426654,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.25,
+        "calidad_evidencia": "MODERADA"
+      }
+    },
+    {
+      "cve_alcaldia": "09013",
+      "alcaldia": "Xochimilco",
+      "anio": 2026,
+      "residencial": {
+        "necesidad_central": 582.783576293821,
+        "necesidad_low": 310.34191838499163,
+        "necesidad_high": 1056.9827909287244,
+        "estado_tendencia": "ESTABLE",
+        "intensidad_territorial": "INTENSIDAD_MEDIA",
+        "percentil_intensidad": 0.5625,
+        "calidad_evidencia": "MODERADA"
+      },
+      "personal_enfermeria": {
+        "necesidad_central": 3656.832747344539,
+        "necesidad_low": 2970.504438538292,
+        "necesidad_high": 4317.747774449925,
+        "estado_tendencia": "ESTABLE",
+        "intensidad_territorial": "INTENSIDAD_MEDIA",
+        "percentil_intensidad": 0.5625,
+        "calidad_evidencia": "ALTA_RELATIVA"
+      },
+      "dia_comunitario": {
+        "necesidad_central": 1299.883305349353,
+        "necesidad_low": 855.5500477701147,
+        "necesidad_high": 1906.657311689836,
+        "estado_tendencia": "ESTABLE",
+        "intensidad_territorial": "INTENSIDAD_MEDIA",
+        "percentil_intensidad": 0.5625,
+        "calidad_evidencia": "MODERADA"
+      }
+    },
+    {
+      "cve_alcaldia": "09013",
+      "alcaldia": "Xochimilco",
+      "anio": 2027,
+      "residencial": {
+        "necesidad_central": 601.6718667930664,
+        "necesidad_low": 320.41421064866705,
+        "necesidad_high": 1091.1833997044605,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_MEDIA",
+        "percentil_intensidad": 0.5625,
+        "calidad_evidencia": "MODERADA"
+      },
+      "personal_enfermeria": {
+        "necesidad_central": 3774.812341716471,
+        "necesidad_low": 3066.448022160998,
+        "necesidad_high": 4456.908259074584,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_MEDIA",
+        "percentil_intensidad": 0.5625,
+        "calidad_evidencia": "ALTA_RELATIVA"
+      },
+      "dia_comunitario": {
+        "necesidad_central": 1341.921206520033,
+        "necesidad_low": 883.2635401143393,
+        "necesidad_high": 1968.2103058141893,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_MEDIA",
+        "percentil_intensidad": 0.5625,
+        "calidad_evidencia": "MODERADA"
+      }
+    },
+    {
+      "cve_alcaldia": "09013",
+      "alcaldia": "Xochimilco",
+      "anio": 2029,
+      "residencial": {
+        "necesidad_central": 639.4842513394692,
+        "necesidad_low": 340.5897057058389,
+        "necesidad_high": 1159.6014589943964,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_MEDIA",
+        "percentil_intensidad": 0.5625,
+        "calidad_evidencia": "MODERADA"
+      },
+      "personal_enfermeria": {
+        "necesidad_central": 4010.538095109744,
+        "necesidad_low": 3258.236195442331,
+        "necesidad_high": 4734.833102549199,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_MEDIA",
+        "percentil_intensidad": 0.4375,
+        "calidad_evidencia": "ALTA_RELATIVA"
+      },
+      "dia_comunitario": {
+        "necesidad_central": 1425.9988931190849,
+        "necesidad_low": 938.7301185198806,
+        "necesidad_high": 2091.2275994001147,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_MEDIA",
+        "percentil_intensidad": 0.5,
+        "calidad_evidencia": "MODERADA"
+      }
+    },
+    {
+      "cve_alcaldia": "09013",
+      "alcaldia": "Xochimilco",
+      "anio": 2031,
+      "residencial": {
+        "necesidad_central": 677.1034243238387,
+        "necesidad_low": 360.6738092006962,
+        "necesidad_high": 1227.6224119698911,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_MEDIA",
+        "percentil_intensidad": 0.4375,
+        "calidad_evidencia": "MODERADA"
+      },
+      "personal_enfermeria": {
+        "necesidad_central": 4244.606845433991,
+        "necesidad_low": 3448.7663268360466,
+        "necesidad_high": 5010.684502870044,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_MEDIA",
+        "percentil_intensidad": 0.4375,
+        "calidad_evidencia": "ALTA_RELATIVA"
+      },
+      "dia_comunitario": {
+        "necesidad_central": 1509.5699411343912,
+        "necesidad_low": 993.9004678383432,
+        "necesidad_high": 2213.4129866896888,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_MEDIA",
+        "percentil_intensidad": 0.4375,
+        "calidad_evidencia": "MODERADA"
+      }
+    },
+    {
+      "cve_alcaldia": "09014",
+      "alcaldia": "Benito Juárez",
+      "anio": 2026,
+      "residencial": {
+        "necesidad_central": 713.8342822023285,
+        "necesidad_low": 376.8587751689841,
+        "necesidad_high": 1307.943803348577,
+        "estado_tendencia": "ESTABLE",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.125,
+        "calidad_evidencia": "MODERADA"
+      },
+      "personal_enfermeria": {
+        "necesidad_central": 4605.607733234929,
+        "necesidad_low": 3716.1904910214143,
+        "necesidad_high": 5471.264451886836,
+        "estado_tendencia": "ESTABLE",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.1875,
+        "calidad_evidencia": "ALTA_RELATIVA"
+      },
+      "dia_comunitario": {
+        "necesidad_central": 1613.714174521965,
+        "necesidad_low": 1051.5176060888446,
+        "necesidad_high": 2392.229765876888,
+        "estado_tendencia": "ESTABLE",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.125,
+        "calidad_evidencia": "MODERADA"
+      }
+    },
+    {
+      "cve_alcaldia": "09014",
+      "alcaldia": "Benito Juárez",
+      "anio": 2027,
+      "residencial": {
+        "necesidad_central": 736.9671415384514,
+        "necesidad_low": 389.17719851817816,
+        "necesidad_high": 1349.900246639232,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.125,
+        "calidad_evidencia": "MODERADA"
+      },
+      "personal_enfermeria": {
+        "necesidad_central": 4750.769137544423,
+        "necesidad_low": 3834.105859294533,
+        "necesidad_high": 5642.663612370976,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.1875,
+        "calidad_evidencia": "ALTA_RELATIVA"
+      },
+      "dia_comunitario": {
+        "necesidad_central": 1665.3127718406904,
+        "necesidad_low": 1085.4778141799056,
+        "necesidad_high": 2467.9157360282315,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.1875,
+        "calidad_evidencia": "MODERADA"
+      }
+    },
+    {
+      "cve_alcaldia": "09014",
+      "alcaldia": "Benito Juárez",
+      "anio": 2029,
+      "residencial": {
+        "necesidad_central": 784.5883397834597,
+        "necesidad_low": 414.5731530851248,
+        "necesidad_high": 1436.1201139485595,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.1875,
+        "calidad_evidencia": "MODERADA"
+      },
+      "personal_enfermeria": {
+        "necesidad_central": 5048.154959670377,
+        "necesidad_low": 4075.95934227696,
+        "necesidad_high": 5993.422079559213,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.1875,
+        "calidad_evidencia": "ALTA_RELATIVA"
+      },
+      "dia_comunitario": {
+        "necesidad_central": 1771.2878248994998,
+        "necesidad_low": 1155.3473019687513,
+        "necesidad_high": 2623.074257719498,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.1875,
+        "calidad_evidencia": "MODERADA"
+      }
+    },
+    {
+      "cve_alcaldia": "09014",
+      "alcaldia": "Benito Juárez",
+      "anio": 2031,
+      "residencial": {
+        "necesidad_central": 834.075823997588,
+        "necesidad_low": 441.0114676902021,
+        "necesidad_high": 1525.5277644031626,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.1875,
+        "calidad_evidencia": "MODERADA"
+      },
+      "personal_enfermeria": {
+        "necesidad_central": 5355.374301973941,
+        "necesidad_low": 4326.1720973238525,
+        "necesidad_high": 6355.297582064279,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.1875,
+        "calidad_evidencia": "ALTA_RELATIVA"
+      },
+      "dia_comunitario": {
+        "necesidad_central": 1881.106086374221,
+        "necesidad_low": 1227.9034412557298,
+        "necesidad_high": 2783.495221762408,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.1875,
+        "calidad_evidencia": "MODERADA"
+      }
+    },
+    {
+      "cve_alcaldia": "09015",
+      "alcaldia": "Cuauhtémoc",
+      "anio": 2026,
+      "residencial": {
+        "necesidad_central": 758.3114768241929,
+        "necesidad_low": 402.3520561397056,
+        "necesidad_high": 1381.2680858926851,
+        "estado_tendencia": "ESTABLE",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.375,
+        "calidad_evidencia": "MODERADA"
+      },
+      "personal_enfermeria": {
+        "necesidad_central": 4814.749580239814,
+        "necesidad_low": 3899.917179063474,
+        "necesidad_high": 5699.807238868154,
+        "estado_tendencia": "ESTABLE",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.375,
+        "calidad_evidencia": "ALTA_RELATIVA"
+      },
+      "dia_comunitario": {
+        "necesidad_central": 1701.0141360690009,
+        "necesidad_low": 1114.832072825193,
+        "necesidad_high": 2506.3166040237224,
+        "estado_tendencia": "ESTABLE",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.375,
+        "calidad_evidencia": "MODERADA"
+      }
+    },
+    {
+      "cve_alcaldia": "09015",
+      "alcaldia": "Cuauhtémoc",
+      "anio": 2027,
+      "residencial": {
+        "necesidad_central": 772.1376340550904,
+        "necesidad_low": 409.7421158139637,
+        "necesidad_high": 1406.233044058269,
+        "estado_tendencia": "ESTABLE",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.375,
+        "calidad_evidencia": "MODERADA"
+      },
+      "personal_enfermeria": {
+        "necesidad_central": 4900.445758276688,
+        "necesidad_low": 3969.739237536213,
+        "necesidad_high": 5800.712882467316,
+        "estado_tendencia": "ESTABLE",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.375,
+        "calidad_evidencia": "ALTA_RELATIVA"
+      },
+      "dia_comunitario": {
+        "necesidad_central": 1731.672623199249,
+        "necesidad_low": 1135.099436058819,
+        "necesidad_high": 2551.074617314545,
+        "estado_tendencia": "ESTABLE",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.375,
+        "calidad_evidencia": "MODERADA"
+      }
+    },
+    {
+      "cve_alcaldia": "09015",
+      "alcaldia": "Cuauhtémoc",
+      "anio": 2029,
+      "residencial": {
+        "necesidad_central": 799.423427881412,
+        "necesidad_low": 424.3521460668519,
+        "necesidad_high": 1455.396335283267,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.375,
+        "calidad_evidencia": "MODERADA"
+      },
+      "personal_enfermeria": {
+        "necesidad_central": 5068.567942341711,
+        "necesidad_low": 4106.918912686285,
+        "necesidad_high": 5998.407719960691,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.375,
+        "calidad_evidencia": "ALTA_RELATIVA"
+      },
+      "dia_comunitario": {
+        "necesidad_central": 1792.0069164278696,
+        "necesidad_low": 1175.068627738037,
+        "necesidad_high": 2638.955527942183,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.375,
+        "calidad_evidencia": "MODERADA"
+      }
+    },
+    {
+      "cve_alcaldia": "09015",
+      "alcaldia": "Cuauhtémoc",
+      "anio": 2031,
+      "residencial": {
+        "necesidad_central": 826.0734890814058,
+        "necesidad_low": 438.6525829787977,
+        "necesidad_high": 1503.2890814903544,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.375,
+        "calidad_evidencia": "MODERADA"
+      },
+      "personal_enfermeria": {
+        "necesidad_central": 5231.581593537097,
+        "necesidad_low": 4240.170317168292,
+        "necesidad_high": 6189.776267026234,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.375,
+        "calidad_evidencia": "ALTA_RELATIVA"
+      },
+      "dia_comunitario": {
+        "necesidad_central": 1850.7326763439617,
+        "necesidad_low": 1214.0728493558909,
+        "necesidad_high": 2724.2535567282603,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.375,
+        "calidad_evidencia": "MODERADA"
+      }
+    },
+    {
+      "cve_alcaldia": "09016",
+      "alcaldia": "Miguel Hidalgo",
+      "anio": 2026,
+      "residencial": {
+        "necesidad_central": 565.5890701423189,
+        "necesidad_low": 298.81491237686566,
+        "necesidad_high": 1035.4234022172243,
+        "estado_tendencia": "ESTABLE",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.1875,
+        "calidad_evidencia": "MODERADA"
+      },
+      "personal_enfermeria": {
+        "necesidad_central": 3640.6272332788017,
+        "necesidad_low": 2939.2012764366787,
+        "necesidad_high": 4322.731170644716,
+        "estado_tendencia": "ESTABLE",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.125,
+        "calidad_evidencia": "ALTA_RELATIVA"
+      },
+      "dia_comunitario": {
+        "necesidad_central": 1277.1377716277148,
+        "necesidad_low": 832.903183593234,
+        "necesidad_high": 1891.599471720208,
+        "estado_tendencia": "ESTABLE",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.1875,
+        "calidad_evidencia": "MODERADA"
+      }
+    },
+    {
+      "cve_alcaldia": "09016",
+      "alcaldia": "Miguel Hidalgo",
+      "anio": 2027,
+      "residencial": {
+        "necesidad_central": 580.7633644195095,
+        "necesidad_low": 306.90691703825564,
+        "necesidad_high": 1062.8982558015507,
+        "estado_tendencia": "ESTABLE",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.1875,
+        "calidad_evidencia": "MODERADA"
+      },
+      "personal_enfermeria": {
+        "necesidad_central": 3735.399936002328,
+        "necesidad_low": 3016.274221184295,
+        "necesidad_high": 4434.51615085514,
+        "estado_tendencia": "ESTABLE",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.125,
+        "calidad_evidencia": "ALTA_RELATIVA"
+      },
+      "dia_comunitario": {
+        "necesidad_central": 1310.9083122605198,
+        "necesidad_low": 855.1671402756604,
+        "necesidad_high": 1941.04545640203,
+        "estado_tendencia": "ESTABLE",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.125,
+        "calidad_evidencia": "MODERADA"
+      }
+    },
+    {
+      "cve_alcaldia": "09016",
+      "alcaldia": "Miguel Hidalgo",
+      "anio": 2029,
+      "residencial": {
+        "necesidad_central": 611.3528604336011,
+        "necesidad_low": 323.24156321400613,
+        "necesidad_high": 1118.1941419236723,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.125,
+        "calidad_evidencia": "MODERADA"
+      },
+      "personal_enfermeria": {
+        "necesidad_central": 3925.592595818107,
+        "necesidad_low": 3171.116895629127,
+        "necesidad_high": 4658.622972379184,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.125,
+        "calidad_evidencia": "ALTA_RELATIVA"
+      },
+      "dia_comunitario": {
+        "necesidad_central": 1378.839599883636,
+        "necesidad_low": 900.0242473423751,
+        "necesidad_high": 2040.337202757154,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.125,
+        "calidad_evidencia": "MODERADA"
+      }
+    },
+    {
+      "cve_alcaldia": "09016",
+      "alcaldia": "Miguel Hidalgo",
+      "anio": 2031,
+      "residencial": {
+        "necesidad_central": 642.138988110539,
+        "necesidad_low": 339.7075001204746,
+        "necesidad_high": 1173.738723107264,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.125,
+        "calidad_evidencia": "MODERADA"
+      },
+      "personal_enfermeria": {
+        "necesidad_central": 4115.991034994562,
+        "necesidad_low": 3326.330115135205,
+        "necesidad_high": 4882.702341376778,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.125,
+        "calidad_evidencia": "ALTA_RELATIVA"
+      },
+      "dia_comunitario": {
+        "necesidad_central": 1447.0344813839904,
+        "necesidad_low": 945.1409168398156,
+        "necesidad_high": 2139.810338426812,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_BAJA",
+        "percentil_intensidad": 0.125,
+        "calidad_evidencia": "MODERADA"
+      }
+    },
+    {
+      "cve_alcaldia": "09017",
+      "alcaldia": "Venustiano Carranza",
+      "anio": 2026,
+      "residencial": {
+        "necesidad_central": 715.4862564464424,
+        "necesidad_low": 380.1862298768667,
+        "necesidad_high": 1301.0009348901765,
+        "estado_tendencia": "ESTABLE",
+        "intensidad_territorial": "INTENSIDAD_MEDIA",
+        "percentil_intensidad": 0.4375,
+        "calidad_evidencia": "MODERADA"
+      },
+      "personal_enfermeria": {
+        "necesidad_central": 4521.305372732511,
+        "necesidad_low": 3666.43945118475,
+        "necesidad_high": 5346.823537530979,
+        "estado_tendencia": "ESTABLE",
+        "intensidad_territorial": "INTENSIDAD_MEDIA",
+        "percentil_intensidad": 0.4375,
+        "calidad_evidencia": "ALTA_RELATIVA"
+      },
+      "dia_comunitario": {
+        "necesidad_central": 1601.284910383181,
+        "necesidad_low": 1051.262986005361,
+        "necesidad_high": 2355.0981550958377,
+        "estado_tendencia": "ESTABLE",
+        "intensidad_territorial": "INTENSIDAD_MEDIA",
+        "percentil_intensidad": 0.4375,
+        "calidad_evidencia": "MODERADA"
+      }
+    },
+    {
+      "cve_alcaldia": "09017",
+      "alcaldia": "Venustiano Carranza",
+      "anio": 2027,
+      "residencial": {
+        "necesidad_central": 738.5878284730018,
+        "necesidad_low": 392.5495880082448,
+        "necesidad_high": 1342.650525120563,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_MEDIA",
+        "percentil_intensidad": 0.4375,
+        "calidad_evidencia": "MODERADA"
+      },
+      "personal_enfermeria": {
+        "necesidad_central": 4663.888205163602,
+        "necesidad_low": 3782.7315081511247,
+        "necesidad_high": 5514.551444188426,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_MEDIA",
+        "percentil_intensidad": 0.4375,
+        "calidad_evidencia": "ALTA_RELATIVA"
+      },
+      "dia_comunitario": {
+        "necesidad_central": 1652.4082269180967,
+        "necesidad_low": 1085.1098282831786,
+        "necesidad_high": 2429.61137149184,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_MEDIA",
+        "percentil_intensidad": 0.4375,
+        "calidad_evidencia": "MODERADA"
+      }
+    },
+    {
+      "cve_alcaldia": "09017",
+      "alcaldia": "Venustiano Carranza",
+      "anio": 2029,
+      "residencial": {
+        "necesidad_central": 785.2813728815444,
+        "necesidad_low": 417.5656814498972,
+        "necesidad_high": 1426.7245042289223,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_MEDIA",
+        "percentil_intensidad": 0.4375,
+        "calidad_evidencia": "MODERADA"
+      },
+      "personal_enfermeria": {
+        "necesidad_central": 4951.039175377566,
+        "necesidad_low": 4017.1443280731214,
+        "necesidad_high": 5852.064168580753,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_MEDIA",
+        "percentil_intensidad": 0.5,
+        "calidad_evidencia": "ALTA_RELATIVA"
+      },
+      "dia_comunitario": {
+        "necesidad_central": 1755.5628365771045,
+        "necesidad_low": 1153.4925335501869,
+        "necesidad_high": 2579.751629807964,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_MEDIA",
+        "percentil_intensidad": 0.4375,
+        "calidad_evidencia": "MODERADA"
+      }
+    },
+    {
+      "cve_alcaldia": "09017",
+      "alcaldia": "Venustiano Carranza",
+      "anio": 2031,
+      "residencial": {
+        "necesidad_central": 832.6047543526704,
+        "necesidad_low": 442.9522849840265,
+        "necesidad_high": 1511.798237232269,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_MEDIA",
+        "percentil_intensidad": 0.5625,
+        "calidad_evidencia": "MODERADA"
+      },
+      "personal_enfermeria": {
+        "necesidad_central": 5240.7842749286365,
+        "necesidad_low": 4253.933058593278,
+        "necesidad_high": 6192.282663983715,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_MEDIA",
+        "percentil_intensidad": 0.5625,
+        "calidad_evidencia": "ALTA_RELATIVA"
+      },
+      "dia_comunitario": {
+        "necesidad_central": 1859.891136873786,
+        "necesidad_low": 1222.7614255018702,
+        "necesidad_high": 2731.3423319869416,
+        "estado_tendencia": "AUMENTO",
+        "intensidad_territorial": "INTENSIDAD_MEDIA",
+        "percentil_intensidad": 0.5625,
+        "calidad_evidencia": "MODERADA"
+      }
+    }
+  ],
+  "nota": "No existe total de servicios: las tres modalidades no son mutuamente excluyentes."
+}

@@ -1,0 +1,66 @@
+{
+  "version_modelo": "1.0.0",
+  "fecha_generacion_utc": "2026-09-16T18:57:24+00:00",
+  "horizontes": [
+    2026,
+    2027,
+    2029,
+    2031
+  ],
+  "servicios": [
+    "RESIDENCIAL",
+    "PERSONAL_ENFERMERIA",
+    "DIA_COMUNITARIO"
+  ],
+  "fuentes_principales": [
+    {
+      "fuente": "INEGI Censo 2020",
+      "anio_referencia": 2020
+    },
+    {
+      "fuente": "CONAPO",
+      "anio_referencia": "Proyecciones 2026, 2027, 2029 y 2031"
+    },
+    {
+      "fuente": "ENASIC",
+      "anio_referencia": 2022
+    },
+    {
+      "fuente": "CAAS/Alojamientos",
+      "anio_referencia": "2015/2020"
+    },
+    {
+      "fuente": "Censos Económicos",
+      "anio_referencia": "2018/2023"
+    },
+    {
+      "fuente": "DENUE",
+      "anio_referencia": "2019, 2022, 2024 y 2026"
+    },
+    {
+      "fuente": "INEGI Marco Geoestadístico",
+      "anio_referencia": "Geometrías de alcaldías y AGEB para trazado del mapa"
+    }
+  ],
+  "advertencias": [
+    "ENASIC nacional se transporta a CDMX como supuesto del modelo.",
+    "CAAS 2020 es un benchmark histórico, no capacidad observada en 2026.",
+    "INGTRHOG laboral no es ingreso total del hogar.",
+    "AGEB es territorialización, no predicción independiente.",
+    "Los servicios no son mutuamente excluyentes y no deben sumarse.",
+    "null significa no disponible o indeterminado; no debe mostrarse como cero."
+  ],
+  "geometria_ageb": {
+    "estado": "NO_PUBLICADA_INCOMPATIBLE",
+    "fuente_inspeccionada": "Data\\processed\\geoestadistico\\cdmx_ageb.json",
+    "ageb_j1": 2433,
+    "coincidentes": 2430,
+    "faltantes": [
+      "0901100261501",
+      "0901101101107",
+      "0901201351227"
+    ],
+    "geometrias_adicionales": 22,
+    "requerimiento": "Conseguir geometría oficial de AGEB urbanas CDMX compatible con las 2,433 claves J.1 antes de publicar mapa poligonal completo."
+  }
+}

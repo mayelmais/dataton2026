@@ -1,0 +1,28 @@
+campo,tipo,nivel_geografico,servicio,descripcion,unidad,anio_referencia,interpretacion,limitacion
+cve_alcaldia,string,alcaldía/AGEB,todos,Clave geoestadística de alcaldía.,clave,2020,Usar como join municipal.,No sustituye cvegeo.
+alcaldia,string,alcaldía/AGEB,todos,Nombre de alcaldía.,texto,2020,Etiqueta de visualización.,No es clave de join.
+anio,integer,alcaldía/AGEB,todos,Año objetivo de la proyección.,año,2026-2031,Horizonte del modelo congelado.,No es año de levantamiento censal.
+servicio,string,alcaldía,RESIDENCIAL/PERSONAL_ENFERMERIA/DIA_COMUNITARIO,Modalidad de servicio.,categoría,2026-2031,No se suman las modalidades.,Servicios no mutuamente excluyentes.
+necesidad_central,number|null,alcaldía,todos,Necesidad latente central aprobada.,personas,2026-2031,Resultado del modelo alcaldía congelado.,No es demanda efectiva ni uso observado.
+necesidad_low,number|null,alcaldía,todos,Sensibilidad baja aprobada.,personas,2026-2031,Escenario de sensibilidad.,No es intervalo oficial.
+necesidad_high,number|null,alcaldía,todos,Sensibilidad alta aprobada.,personas,2026-2031,Escenario de sensibilidad.,No es intervalo oficial.
+share_60plus,number|null,alcaldía,todos,Participación de población 60+ en alcaldía.,proporción,proyección CONAPO,Contexto demográfico municipal.,No identifica personas con necesidad.
+cambio_abs_vs_2026,number|null,alcaldía,todos,Cambio absoluto contra 2026.,personas,2026-2031,Comparación con línea base 2026.,No es tasa anual.
+cambio_pct_vs_2026,number|null,alcaldía,todos,Cambio relativo contra 2026.,proporción,2026-2031,Comparación con línea base 2026.,Puede ser null si no aplica.
+estado_tendencia,string,alcaldía,todos,Clasificación aprobada de cambio temporal.,categoría,2026-2031,Etiqueta descriptiva.,No es score nuevo.
+intensidad_territorial,string|null,alcaldía,todos,Intensidad territorial aprobada en I.1.,categoría,2026-2031,Contexto de prioridad territorial existente.,No es predicción nueva.
+percentil_intensidad,number|null,alcaldía,todos,Percentil de intensidad aprobado en I.1.,percentil,2026-2031,Comparación entre alcaldías.,No usar como valor absoluto.
+calidad_evidencia,string|null,alcaldía,todos,Calidad de evidencia aprobada.,categoría,fuentes mixtas,Comunica limitaciones de evidencia.,No es precisión oficial INEGI.
+presion_residencial,number|null,alcaldía,RESIDENCIAL,Presión potencial contra capacidad CAAS histórica.,razón,CAAS 2020,Sólo nivel alcaldía.,CAAS no es capacidad observada en 2026.
+warning_capacidad_caas,string|null,alcaldía,RESIDENCIAL,Advertencia sobre capacidad CAAS.,texto,2020,Leer junto a presión residencial.,No extrapolar a AGEB.
+cvegeo,string,AGEB,todos,Clave AGEB para join espacial.,clave,Censo 2020,Unir con geometry_ageb.geojson cuando exista fuente completa.,No usar como predicción independiente.
+P_60YMAS,integer|null,AGEB,todos,Población 60+ censal observada.,personas,Censo 2020,Base del ponderador de localización.,null indica supresión; no equivale a cero.
+POBTOT,integer|null,AGEB,todos,Población total censal.,personas,Censo 2020,Contexto de tamaño AGEB.,No usar para imputar P_60YMAS.
+share_60plus_ageb,number|null,AGEB,todos,P60+ / POBTOT de AGEB.,proporción,Censo 2020,Mide envejecimiento relativo local.,No es share de necesidad.
+residencial_central,number|null,AGEB,RESIDENCIAL,Localización territorial estimada de necesidad residencial.,personas,2026-2031,Distribuye el total alcaldía por P60+.,No es predicción AGEB independiente.
+personal_central,number|null,AGEB,PERSONAL_ENFERMERIA,Localización territorial estimada de necesidad de personal.,personas,2026-2031,Distribuye el total alcaldía por P60+.,No es predicción AGEB independiente.
+dia_central,number|null,AGEB,DIA_COMUNITARIO,Localización territorial estimada de día comunitario.,personas,2026-2031,Distribuye el total alcaldía por P60+.,No es predicción AGEB independiente.
+peso_p60,number|null,AGEB,todos,Peso de P60+ normalizado dentro de alcaldía.,proporción,Censo 2020,Los pesos observados suman 1 por alcaldía.,null en supresión; no es cero.
+peso_estado,string,AGEB,todos,Estado de disponibilidad P60+.,categoría,Censo 2020,OBSERVADO o INDETERMINADO_SUPRESION.,No imputar supresiones.
+flag_cobertura_espacial_incompleta,boolean,AGEB,todos,Indica supresión P60+ en alguna AGEB de la alcaldía.,booleano,Censo 2020,Advertencia municipal de cobertura.,No modifica necesidades.
+mostrar_ageb_como_indeterminada,boolean,AGEB,todos,Bandera UI para AGEB con P60+ suprimida.,booleano,Censo 2020,"Mostrar aviso, no cero.",No estima población 60+.

@@ -1,0 +1,13 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    {
+      "source": "/rewrite-test",
+      "destination": "/"
+    },
+    {
+      "source": "/backend/:path*",
+      "destination": "https://dataton2026-api-one.vercel.app/api/:path*"
+    }
+  ]
+}

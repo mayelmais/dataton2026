@@ -1,0 +1,48 @@
+{
+  "version": "1.0.0",
+  "input_hashes": {
+    "Data\\processed\\modelo_demanda\\etapa_i_1\\indicadores_finales_servicio_alcaldia.csv": "8641ae4b5c719c386de642ace94ab193845b9949aed3db978635ff7ca264ae85",
+    "Data\\processed\\modelo_demanda\\etapa_i_1\\textos_interpretacion_ui.csv": "196b1765e087df20e8039dacafacfd65e26fa4ad4a970d72536f313bc2343ca9",
+    "Data\\processed\\modelo_demanda\\etapa_j_1\\territorializacion_ageb_anio_wide.csv": "3ba995bc1a334415e4c6a3e3391fd4441cfe07483b6f4912258cea98b38058e9",
+    "Data\\processed\\modelo_demanda\\etapa_j_1_1\\campos_ui_cobertura_ageb.csv": "734089bb71f27546b74a92b8813eb36236f9a531b615555ff769453be86f789d",
+    "Data\\processed\\modelo_demanda\\etapa_j_1_1\\cobertura_espacial_alcaldia.csv": "7d9d08e814d5960af3b3c749befd2d0089799d69b5dd9734b5ce4c754d862dbc",
+    "Data\\processed\\denue\\denue_cdmx_adultos_mayores_2026_limpio.csv": "c5d08f15f42bbc8aa5b3b5747c9feb7540b2641e7956462de3ddc6cc76f0b6cf",
+    "Data\\raw\\denue\\denue_2026\\conjunto_de_datos\\denue_cdmx_adultos_mayores_2026.csv": "d4101f12463d554401be1e22315cc24b3a3a9ca5f46419af782fd967d33692a9",
+    "Data\\processed\\geoestadistico\\cdmx_ageb.json": "20c762ef53c96c50b809d90dc00b4e1f2d96523ac881c36fe1877a55fe3c4cee"
+  },
+  "output_hashes": {
+    "ageb_anio.json": "d8b7a312714f61fa018a7e0910bf09444c0c3078b67b0f43077303b3015326bd",
+    "alcaldia_anio_resumen.json": "f14502e33f9c15db139f1781a68d157a06126d6a62ec55b5da95fc3653405426",
+    "alcaldia_servicio_anio.json": "9e7d56162fb392632a12b7ecbbe9b697e059f4f9d492a2f7aade551ade853c06",
+    "catalogo_api_produccion.csv": "8cd5fa72fe4212bf6c773db92ad16b8d2d4baa1af17bfc2d0d456b8f64e249c4",
+    "metadata_modelo.json": "edfb308b28f714161744a16d3705b7b8481cf42c5e96b915f18de00d79f27c79",
+    "oferta_denue_puntos.json": "7afa770d82bae582acafe145e5c348ea2d34ff9ccc5c5289513857b670c3ac4f",
+    "README.md": "74ceeb3db43290b3484c1e048d954df0376c975d3a42adafa0a043f9b092f9fa",
+    "tooltips_ui.json": "71cff7c102081a7bc1d06be62e8ca07c82a96647e032520807e5c76c45e9617e",
+    "validaciones_produccion.csv": "680850642c34c3412b4264f42884f495f74660c53fae0940683047602d283c75"
+  },
+  "output_bytes": {
+    "ageb_anio.json": 8356684,
+    "alcaldia_anio_resumen.json": 75163,
+    "alcaldia_servicio_anio.json": 281802,
+    "catalogo_api_produccion.csv": 4612,
+    "metadata_modelo.json": 1747,
+    "oferta_denue_puntos.json": 101522,
+    "README.md": 2380,
+    "tooltips_ui.json": 46189,
+    "validaciones_produccion.csv": 2838
+  },
+  "geometry_ageb": {
+    "estado": "NO_PUBLICADA_INCOMPATIBLE",
+    "fuente_inspeccionada": "Data\\processed\\geoestadistico\\cdmx_ageb.json",
+    "ageb_j1": 2433,
+    "coincidentes": 2430,
+    "faltantes": [
+      "0901100261501",
+      "0901101101107",
+      "0901201351227"
+    ],
+    "geometrias_adicionales": 22,
+    "requerimiento": "Conseguir geometría oficial de AGEB urbanas CDMX compatible con las 2,433 claves J.1 antes de publicar mapa poligonal completo."
+  }
+}
